@@ -89,13 +89,13 @@ export default function TopNav({ activePanel }: TopNavProps) {
   return (
     // No mark and no name: the page opens on the name set at display size two
     // lines below, and a second lockup in the bar only competed with it.
-    <nav className="sticky top-0 z-40 bg-[var(--bg)]/95 backdrop-blur-md border-b border-[var(--border)]">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="flex items-center justify-between gap-4 sm:gap-8 h-14 sm:h-16">
+    <nav className="fixed left-1/2 top-0 z-40 -translate-x-1/2 max-w-[calc(100%-1rem)]">
+      <div className="rounded-b-2xl md:rounded-b-3xl bg-black px-3 sm:px-5 md:px-8">
+        <div className="flex items-center gap-3 sm:gap-6 md:gap-10 h-11 sm:h-12">
           {/* The negative margin cancels the first tab's own padding so its
               label starts on the same vertical line as the content below; the
               1px inset leaves room for a focus ring the overflow would clip. */}
-          <div ref={stripRef} className="nav-scroll relative flex items-center min-w-0 px-1 -ml-3.5 sm:-ml-4 overflow-x-auto scrollbar-none">
+          <div ref={stripRef} className="nav-scroll relative flex items-center min-w-0 px-1 overflow-x-auto scrollbar-none">
             {navItems.map((item) => (
               <a
                 key={item.key}
@@ -105,8 +105,8 @@ export default function TopNav({ activePanel }: TopNavProps) {
                 aria-current={activePanel === item.key ? "true" : undefined}
                 className={`flex-shrink-0 px-2.5 sm:px-3 py-2 text-[13px] sm:text-sm font-medium transition-colors duration-200 ${
                   activePanel === item.key
-                    ? "text-[var(--accent)]"
-                    : "text-[var(--text-muted)] hover:text-[var(--text)]"
+                    ? "text-hero"
+                    : "text-hero/60 hover:text-hero"
                 }`}
               >
                 {item.label}
@@ -115,7 +115,7 @@ export default function TopNav({ activePanel }: TopNavProps) {
 
             <span
               aria-hidden="true"
-              className={`absolute bottom-0 left-0 h-0.5 w-px bg-[var(--accent)] origin-left ${
+              className={`absolute bottom-0 left-0 h-0.5 w-px bg-hero origin-left ${
                 indicator.width ? "nav-indicator" : ""
               }`}
               style={{
@@ -132,18 +132,18 @@ export default function TopNav({ activePanel }: TopNavProps) {
                 onClick={() => lang !== "ko" && toggleLang()}
                 aria-pressed={lang === "ko"}
                 className={`transition-colors duration-200 ${
-                  lang === "ko" ? "text-[var(--accent)]" : "text-[var(--text-muted)] hover:text-[var(--text)]"
+                  lang === "ko" ? "text-hero" : "text-hero/60 hover:text-hero"
                 }`}
                 aria-label="한국어"
               >
                 KO
               </button>
-              <span aria-hidden="true" className="w-px h-2.5 bg-[var(--border)]" />
+              <span aria-hidden="true" className="w-px h-2.5 bg-hero/25" />
               <button
                 onClick={() => lang !== "en" && toggleLang()}
                 aria-pressed={lang === "en"}
                 className={`transition-colors duration-200 ${
-                  lang === "en" ? "text-[var(--accent)]" : "text-[var(--text-muted)] hover:text-[var(--text)]"
+                  lang === "en" ? "text-hero" : "text-hero/60 hover:text-hero"
                 }`}
                 aria-label="English"
               >
@@ -153,7 +153,7 @@ export default function TopNav({ activePanel }: TopNavProps) {
 
             <button
               onClick={toggleTheme}
-              className="-mr-1.5 p-1.5 text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors"
+              className="-mr-1.5 p-1.5 text-hero/60 hover:text-hero transition-colors"
               aria-label={t.themeLabel}
             >
               {theme === "dark" ? <MoonIcon /> : <SunIcon />}

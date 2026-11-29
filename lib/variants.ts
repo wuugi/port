@@ -28,12 +28,12 @@ const configs: Record<Variant, VariantConfig> = {
     intro: {
       ko:
         "조직이 갖고 있는 문제점과 니즈를 구조화·분석하고, AI를 활용해 해결할 수 있는 시스템을 설계해 직접 구현하는 AX Manager입니다.\n\n" +
-        "사람이 반복하던 데이터 모니터링 업무를 에이전트와 자동화 도구로 옮기고, 그 결과가 실제로 맞는지 데이터로 검증해 왔습니다. 또한 고정된 워크플로우에서 벗어나 스스로 트러블슈팅을 하며 개선할 수 있는 에이전트를 만들어 조직의 문제를 해결했습니다.\n\n" +
-        "고객의 니즈와 문제를 명확하게 분석해 AI로 해결할 수 있는 부분과 사람이 집중해서 처리해야 하는 부분을 구조화하고, 원하는 문제 해결과 안정성을 함께 확보하는 AX를 하고 있습니다.",
+        "사람이 반복하던 데이터 모니터링 업무를 에이전트와 자동화 도구로 옮기고, 그 결과가 실제로 맞는지 데이터로 검증해 왔습니다. 고정된 워크플로우에서 벗어나 스스로 트러블슈팅하며 개선하는 에이전트도 만들었습니다.\n\n" +
+        "AI가 처리할 부분과 사람이 집중해야 할 부분을 나눠, 문제를 해결하면서도 운영이 안정적으로 유지되도록 합니다.",
       en:
         "An AX Manager who structures and analyses the problems and needs an organisation has, then designs and personally builds AI systems that solve them.\n\n" +
-        "I have moved repetitive data-monitoring work from people to agents and automation tools, and checked with data that the results actually hold. Beyond fixed workflows, I have built agents that troubleshoot and improve on their own to solve the organisation's problems.\n\n" +
-        "I do AX work by analysing customer needs and problems, separating what AI can handle from what people need to focus on, and aiming for both the result and stability.",
+        "I have moved repetitive data-monitoring work from people to agents and automation tools, and checked with data that the results actually hold. I have also built agents that go beyond fixed workflows, troubleshooting and improving on their own.\n\n" +
+        "I separate what AI should handle from what people need to focus on, so problems get solved and operations stay stable.",
     },
     projectOrder: ["proj-flex-4", "proj-flex-3", "proj-flex-1", "proj-flex-2"],
     extraTags: {

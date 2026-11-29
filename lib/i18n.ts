@@ -8,6 +8,7 @@ export interface UiStrings {
   projectsHeading: string;
   skillsHeading: string;
   contactHeading: string;
+  name: string;
   email: string;
   phone: string;
   education: string;
@@ -44,6 +45,7 @@ export const ui: Record<Lang, UiStrings> = {
     projectsHeading: "프로젝트",
     skillsHeading: "기술 스택 & 역량",
     contactHeading: "연락하기",
+    name: "이름",
     email: "이메일",
     phone: "전화번호",
     education: "학력",
@@ -78,6 +80,7 @@ export const ui: Record<Lang, UiStrings> = {
     projectsHeading: "Projects",
     skillsHeading: "Skills & Capabilities",
     contactHeading: "Get in Touch",
+    name: "Name",
     email: "Email",
     phone: "Phone",
     education: "Education",

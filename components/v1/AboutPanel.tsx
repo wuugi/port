@@ -1,6 +1,8 @@
 "use client";
 
 import Image from "next/image";
+import { ArrowRight } from "lucide-react";
+import { PrismaHero, PullUp } from "@/components/ui/prisma-hero";
 import { personInfo } from "@/lib/static-data";
 import { useLang } from "@/lib/lang-context";
 import { ui, tPerson } from "@/lib/i18n";
@@ -26,53 +28,53 @@ export default function AboutPanel({ variant = "default" }: { variant?: Variant 
   const displayName = lang === "en" && personInfo.nameEn ? personInfo.nameEn : personInfo.name;
 
   return (
-    <div className="space-y-10">
-      {/* Lead: one identity block — the person, the claim, and the evidence for it. */}
-      <section>
-        <div className="flex flex-col sm:flex-row sm:items-start gap-6 sm:gap-8">
-          {/* No frame: the photograph is its own edge, and with the panel cards
-              gone a tinted border here would be the loudest box on the page. */}
-          <div className="w-24 h-24 sm:w-32 sm:h-32 overflow-hidden bg-[var(--bg-card)] flex items-center justify-center flex-shrink-0">
-            {personInfo.profileImage ? (
-              // The source is 921×1152 but the box is 96–128 CSS px, so 128 is the
-              // real intrinsic size: retina then fetches the 256px candidate rather
-              // than a 640px one. `priority` keeps the LCP element eager.
-              <Image
-                src={personInfo.profileImage}
-                alt={personInfo.name}
-                width={128}
-                height={128}
-                priority
-                className="w-full h-full object-cover object-top"
-              />
-            ) : (
-              <span className="text-[var(--accent)] text-4xl font-bold">{displayName.charAt(0)}</span>
-            )}
-          </div>
-
-          <div className="min-w-0 flex-1">
-            <h2 className="text-3xl sm:text-4xl font-bold text-[var(--text)] tracking-tight">
-              {displayName}
-            </h2>
-            <p className="mt-2 text-[var(--accent)] text-base sm:text-lg text-balance">{p.title}</p>
-
-            {/* No artificial cap: the text fills the column the photo leaves, so
-                lines break on their own rhythm instead of against a narrow gutter.
-                The intro is authored as paragraphs and stays paragraphs — run
-                together it is a five-sentence wall on a page meant to be scanned. */}
-            <div className="mt-6 space-y-4 text-[var(--text-muted)] leading-[1.9] text-[15px] text-pretty">
+    <div>
+      <PrismaHero
+        title={displayName}
+        aside={
+          <>
+            <PullUp delay={0.4} className="flex items-center gap-4">
+              {personInfo.profileImage && (
+                <Image
+                  src={personInfo.profileImage}
+                  alt={personInfo.name}
+                  width={64}
+                  height={64}
+                  priority
+                  className="w-14 h-14 sm:w-16 sm:h-16 rounded-full object-cover object-top flex-shrink-0"
+                />
+              )}
+              <p className="text-ink text-base sm:text-lg font-medium text-balance">{p.title}</p>
+            </PullUp>
+            <PullUp delay={0.5} className="space-y-3 text-xs sm:text-sm md:text-base text-ink/80 leading-[1.5] text-pretty">
               {p.intro.split("\n\n").map((para) => (
                 <p key={para.slice(0, 24)}>{para}</p>
               ))}
-            </div>
-          </div>
-        </div>
-      </section>
+            </PullUp>
+            <PullUp delay={0.7}>
+              <a
+                href="#contact"
+                className="group inline-flex items-center gap-2 rounded-full bg-ink py-1 pl-5 pr-1 text-sm font-medium text-paper transition-all hover:gap-3 sm:text-base"
+              >
+                {t.contactHeading}
+                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-paper transition-transform group-hover:scale-110 sm:h-10 sm:w-10">
+                  <ArrowRight className="h-4 w-4 text-ink" aria-hidden="true" />
+                </span>
+              </a>
+            </PullUp>
+          </>
+        }
+      />
 
+      <div className="max-w-6xl mx-auto w-full px-4 sm:px-6">
       {/* 자격증 and 어학 are separate facts and now say so, instead of sharing one
           merged label above three flat lines. */}
       <section className="border-t border-[var(--border)] pt-2 mt-10">
         <dl>
+          <Fact label={t.name}>
+            <p className="text-[var(--text)] text-sm font-medium">{displayName}</p>
+          </Fact>
+
           <Fact label={t.email}>
             <a
               href={`mailto:${personInfo.email}`}
@@ -111,6 +113,7 @@ export default function AboutPanel({ variant = "default" }: { variant?: Variant 
           </Fact>
         </dl>
       </section>
+      </div>
     </div>
   );
 }

@@ -45,12 +45,11 @@ export default function PortfolioV1({ variant = "default" }: { variant?: Variant
   return (
     <div className="min-h-screen bg-[var(--bg)] flex flex-col">
       <TopNav activePanel={activePanel} />
-      <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 py-10 sm:py-14">
-        {/* One continuous document. scroll-mt clears the sticky header so a
-            section's heading is not hidden underneath it on arrival. */}
-        <section id="about" className="scroll-mt-20">
-          <AboutPanel variant={variant} />
-        </section>
+      {/* The hero runs edge to edge, so About sits outside the centred column. */}
+      <section id="about" className="scroll-mt-20">
+        <AboutPanel variant={variant} />
+      </section>
+      <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 pb-10 sm:pb-14">
         <section id="career" className="scroll-mt-20 mt-16 sm:mt-20 pt-10 border-t border-[var(--border)]">
           <CareerPanel />
         </section>
