@@ -73,19 +73,18 @@ what the presentation must serve.
   project databases, the About page, the skills database and the template page;
   sharing inherits, so connecting a parent page covers everything beneath it.
 - The `/v2` route and `components/v2/` have been **removed**.
-- **Role variants (confirmed 2026-10-25):** `/` targets operations-manager roles;
-  `/axm` is the link sent when applying to AI-automation / AX Manager roles. A variant
-  swaps only the title, intro, project order and extra tags (`lib/variants.ts`);
-  tags beyond the Notion categories (e.g. AI 에이전트) appear on `/axm` only; career, figures
-  and every project field stay shared, so a project-copy fix lands on both pages.
+- **One page (confirmed 2026-12-10):** `/` targets AI FDE / GTM Engineer roles. The
+  `/axm` variant was retired and redirects to `/`; its project order and extra tags
+  (e.g. AI 에이전트, not in the Notion categories) became the default in `lib/variants.ts`.
+  The operations-manager intro was removed. Separate git branches per role were
+  considered and rejected: one `main`, one page.
 - **Copy source (confirmed 2026-10-25):** when project copy is wrong, fix the Notion
   page first, then carry the corrected text into `lib/static-data.ts` in KO and EN.
 
 ## Brand Commitments
 
 - Name: 김현욱 / Kim Hyun Uk.
-- Title: "고객 경험과 데이터를 보는 Operation Manager", as authored on the Notion About
-  page. **No years-of-experience claim in the title:** Notion states 총 5년 5개월, so the
+- Title: "AI FDE / GTM Engineer", as authored on the Notion About page (2026-12-10). **No years-of-experience claim in the title:** Notion states 총 5년 5개월, so the
   earlier "(6년차)" / "6-Year" overstated it in English.
 - Company names as authored. Korean keeps **자비스앤빌런즈 (삼쩜삼)** — 삼쩜삼 is the
   recognisable service brand and must not be dropped for brevity. English uses

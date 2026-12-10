@@ -10,12 +10,12 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "김현욱 포트폴리오 | Operation Manager",
-  // Matches the page: no years-of-experience claim, since the record says
-  // 5년 5개월 and this is the line a search result shows first.
+  title: "김현욱 포트폴리오 | AI FDE / GTM Engineer",
+  // Matches the page: no years-of-experience claim, and the wording is the
+  // Notion intro's own.
   description:
-    "서비스 이슈를 데이터로 분석하고 고객 여정 전반을 설계해온 Operation Manager 김현욱의 포트폴리오입니다. 마이다스인 · 자비스앤빌런즈(삼쩜삼) · 플렉스.",
-  keywords: ["포트폴리오", "오퍼레이션 매니저", "서비스 운영", "고객 경험", "데이터 분석"],
+    "AI 활용 GTM Engineer로 영업 기회를 포착해 전달하고, 영업 전략을 수립·관리하는 김현욱의 포트폴리오입니다. 마이다스인 · 자비스앤빌런즈(삼쩜삼) · 플렉스.",
+  keywords: ["포트폴리오", "AI FDE", "GTM Engineer", "온톨로지", "AI 에이전트", "고객 경험"],
 };
 
 export default function RootLayout({

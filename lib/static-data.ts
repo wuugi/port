@@ -3,25 +3,27 @@ import type { CareerItem, Project, SkillItem, PersonInfo, CompanyKey } from "./t
 export const personInfo: PersonInfo = {
   name: "김현욱",
   nameEn: "Kim Hyun Uk",
-  title: "고객 경험과 데이터를 보는 Operation Manager",
+  title: "AI FDE / GTM Engineer",
   email: "hyunuk1245@naver.com",
   phone: "010-2515-5238",
-  // Authored in Notion (자기소개 페이지). Paragraphs are split on a blank line.
+  // Authored in Notion (About page, rewritten by the author 2026-12-10). Paragraphs are split on a blank line.
   intro:
-    "서비스 이슈 분석 및 개선을 주도하며 고객 중심의 운영 전략을 수립해온 Operation Manager입니다. 고객 여정 전반을 설계하면서 서비스 인지부터 종료까지 만족스러운 경험을 제공하기 위해 노력했습니다.\n\n" +
-    "고객이 갖고 있는 불편사항을 직접 컨택해 확인하고, 그 개선점을 팀과 제품을 통해 이끌어내면서 제품의 가치를 고객이 온전히 느낄 수 있도록 만들었습니다.\n\n" +
-    "고객에게 더 집중할 수 있도록 AI로 업무 효율을 높였고, 고객을 위해 일할 수 있는 환경을 만들었습니다.",
+    "고객 운영과 CX 업무를 맡으며 고객 문제를 직접 정의해 온 경험을 바탕으로 AI 활용 GTM Engineer로 영업 기회를 포착해 전달하고, 영업 전략을 수립·관리하고 있습니다.\n\n" +
+    "AI를 안정성을 고려하여 활용할 수 있도록 온톨로지와 하네스를 구축했습니다. 이를 통해 데이터 오사용과 outdate 자료 이용을 막았습니다. 또한 CX팀 업무 간 모니터링 에이전트를 구축하여 사람 검수 대비 오판단 20% 감소, 판정 누락 0건을 확인했습니다.\n\n" +
+    "개인 프로젝트로 AI를 이용한 앱 출시를 진행했습니다. 뿐만 아니라 개인 사이드 프로젝트를 통해 특정 업무의 니즈를 수집, 진행하는 프로세스의 문제를 파악해 AI를 활용하여 이를 해결하는 FDE 업무도 진행했습니다. 이를 통해 데이터 정확도는 100% 유지, 업무 시간을 50% 감소시켰습니다.\n\n" +
+    "문제 파악과 해결 방법 기획, 안정성을 고려하여 실행하는 실행력을 바탕으로 AI를 활용한 다양한 문제를 해결하고 있습니다.",
   education: "경희대학교 지리학/언론정보학",
   educationPeriod: "2014.03 - 2020.02",
   certifications: ["SQLD (23.12.15)"],
   languages: ["영어 일상 회화 가능", "OPIc IH (2026.09)"],
   profileImage: "/profile.png",
   en: {
-    title: "Operations Manager Focused on Customer Experience & Data",
+    title: "AI FDE / GTM Engineer",
     intro:
-      "An Operations Manager who leads service issue analysis and improvement and builds customer-focused operating strategy. I worked on the whole customer journey, from first hearing about a service to leaving it, to give customers a good experience.\n\n" +
-      "I contacted customers directly to learn what was inconvenient for them, then pushed for fixes through the team and the product, so customers could feel the full value of the product.\n\n" +
-      "I used AI to work more efficiently so I could focus more on customers, and built a way of working around them.",
+      "Drawing on customer operations and CX work, where I defined customer problems firsthand, I work as a GTM Engineer using AI: spotting sales opportunities and passing them on, and setting and managing sales strategy.\n\n" +
+      "To use AI with stability in mind, I built an ontology and a harness. They keep data from being misused and stop outdated materials from being used. I also built a monitoring agent for the CX team's work and confirmed 20% fewer misjudgements than human review, with zero missed judgements.\n\n" +
+      "As a personal project, I released an app built with AI. Through side projects I have also done FDE work: gathering the needs of a specific job, finding the problems in how it ran, and solving them with AI. Data accuracy stayed at 100% and work time fell by 50%.\n\n" +
+      "I solve a range of problems with AI by finding the problem, planning the fix, and carrying it out with stability in mind.",
     education: "Kyung Hee University, Geography / Journalism & Communications",
     certifications: ["SQLD (Dec 15, 2023)"],
     languages: ["Conversational English", "OPIc IH (Sep 2026)"],
