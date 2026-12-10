@@ -61,18 +61,29 @@ function ProjectRow({
   );
 }
 
-export default function ProjectsPanel({ variant = "default" }: { variant?: Variant }) {
+/** `side` renders the personal projects alone, without the employer tabs. */
+export default function ProjectsPanel({
+  variant = "default",
+  side = false,
+}: {
+  variant?: Variant;
+  side?: boolean;
+}) {
   const { lang } = useLang();
   const t = ui[lang];
   const labels = lang === "en" ? companyLabelsEn : companyLabels;
 
-  const [activeCompany, setActiveCompany] = useState<CompanyKey>("flex");
+  const [activeCompany, setActiveCompany] = useState<CompanyKey>(side ? "personal" : "flex");
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   // Notion is pulled at author time by npm run sync:notion, so the list is
   // present in the first paint instead of arriving a network round trip later.
-  const rawProjects = useMemo(() => variantProjects(variant), [variant]);
+  // Side projects are kept out of the work count so they never read as employment.
+  const rawProjects = useMemo(
+    () => variantProjects(variant).filter((p) => (p.company === "personal") === side),
+    [variant, side]
+  );
 
-  const companies: CompanyKey[] = ["flex", "jarvis", "midas"];
+  const companies: CompanyKey[] = side ? [] : ["flex", "jarvis", "midas"];
   // Translating all 12 projects on every keystroke of state (tab change, modal
   // open) was pure waste; only the visible company's cards need translating.
   const filtered = useMemo(
@@ -83,7 +94,7 @@ export default function ProjectsPanel({ variant = "default" }: { variant?: Varia
     [rawProjects, activeCompany, lang]
   );
   const counts = useMemo(() => {
-    const acc = { flex: 0, jarvis: 0, midas: 0 } as Record<CompanyKey, number>;
+    const acc = { flex: 0, jarvis: 0, midas: 0, personal: 0 } as Record<CompanyKey, number>;
     for (const p of rawProjects) acc[p.company]++;
     return acc;
   }, [rawProjects]);
@@ -91,10 +102,13 @@ export default function ProjectsPanel({ variant = "default" }: { variant?: Varia
   return (
     <div className="space-y-8">
       <div className="flex items-baseline justify-between flex-wrap gap-4">
-        <h2 className="text-xl font-bold text-[var(--text)]">{t.projectsHeading}</h2>
+        <h2 className="text-xl font-bold text-[var(--text)]">
+          {side ? t.sideProjectsHeading : t.projectsHeading}
+        </h2>
         <span className="text-[var(--text-muted)] text-sm">{t.totalProjects(rawProjects.length)}</span>
       </div>
 
+      {/* With no tabs (side) this is just the hairline under the heading. */}
       <div className="flex gap-5 sm:gap-7 flex-wrap border-b border-[var(--border)]">
         {companies.map((company) => {
           const isActive = activeCompany === company;

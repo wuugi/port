@@ -80,7 +80,8 @@ export const careerData: CareerItem[] = [
   {
     company: "플렉스",
     companyKey: "flex",
-    period: "2026.1",
+    role: "Customer Experience Manager",
+    period: "2026.1 – 2026.11",
     tasks: [
       "CRM 전체 개편 및 관리",
       "요금제 개편 전환 로직 설계 및 고객 안내 프로세스 기획·운영",
@@ -106,10 +107,72 @@ export const careerData: CareerItem[] = [
       ],
     },
   },
+  {
+    company: "플렉스",
+    companyKey: "flex",
+    role: "GTM Engineer",
+    period: "2026.11",
+    tasks: [
+      "AI 활용 영업 Enablement 시스템 구현 및 구축",
+      "CRM 데이터 싱크 및 관리 체계 구축",
+      "GTM Brain 학습 및 활용 시스템 구축",
+      "AI 시스템 온톨로지 및 하네스 구축",
+      "영업 활동 자체 학습 프로그레스 시스템 구축",
+    ],
+    en: {
+      tasks: [
+        "Building an AI-based sales enablement system",
+        "Setting up CRM data sync and its management",
+        "Building the GTM Brain learning and usage system",
+        "Building the ontology and harness for AI systems",
+        "Building a self-learning progress system for sales activity",
+      ],
+    },
+  },
 ];
 
 export const projectsData: Project[] = [
   // FLEX
+  {
+    id: "proj-flex-5",
+    title: "GTM Brain 온톨로지 구축",
+    company: "flex",
+    period: "2026.11",
+    summary:
+      "회사 방향과 맞지 않는 영업 전략과 outdated 자료 때문에 고객 소통을 일원화할 수 없었습니다. GTM Brain으로 정본 데이터를 정립하고, 정본 외 액션을 금지하는 가이드라인 시스템을 구축했습니다.",
+    role: "시스템 기획 및 구축",
+    result: "GTM Brain 시스템 구축, 최신화 자료 자동 업데이트 시스템 구축",
+    tags: ["프로젝트 개선"],
+    background: "영업에 쓰는 소개서, 산업별 전략, 컨택 메시지가 구성원마다 모두 달랐습니다.",
+    problem:
+      "리드 - RD 이후 고객에게 전달하는 메시지가 달라졌고, 전환율 저하와 매출 감소로 이어졌습니다. 특정 구성원의 퍼포먼스가 팀 전체에 학습되지 못했습니다. 팀 전체 성과가 개선되지 못해 매출 목표 달성에 실패했습니다.",
+    process: [
+      "업무 현황 파악 — 컨설턴트 업무 현황을 파악해 문제점 구체화. 자료 업데이트 미파악, 산업 조사 시 다른 자료 활용, 기존 전략에 대한 매몰 문제 확인. 신규 메시지에 대한 파악 부족, 파악하려는 노력 부족 확인",
+      "필요 사항 구체화, 온톨로지 구조화 — 가이드를 통한 필수 메시지 추가, outdated 데이터 입력 제한, 회사 전략 메시지 자동 입력과 산업별 주요 메시지 관리, objection 관리 메시지. 데이터베이스별 연결·참조 구조와 필수 데이터베이스의 연결성, 확장성 파악",
+      "시스템 테스트 및 구현 — Day ai, Claude Code, Notion·Slack MCP 등으로 기존 자료 취합 방안 구축. 데이터 적재와 자동 업데이트 프로세스 드라이런 테스트: 업데이트 자료, 슬랙 메시지, 노션 데이터베이스 업데이트, Day ai 딜 전환 성공 시 메시지 학습 확인. 자동 업데이트 및 판정 기준 설정. 정본 데이터 활용 시스템 테스트 및 구축: outdate 자료 입력 불가, 산업별 전략 제안과 고객 니즈별 공통 메시지 전달",
+    ],
+    fullResult:
+      "온톨로지 구축으로 영업 전략과 자산을 통일했습니다. objection 대응과 제품 기능 질문에 동일한 기준 구조를 설정했습니다. 자동 학습 구조로 자료가 최신 상태로 유지됩니다.",
+    notionUrl: "https://app.notion.com/p/4268937a33b180c78519c7c2afd57307",
+    en: {
+      title: "GTM Brain Ontology",
+      summary:
+        "Sales strategies that did not fit the company's direction, and outdated materials, kept customer communication from being unified. I set canonical data in GTM Brain and built a guideline system that blocks actions outside it.",
+      role: "System planning and build",
+      result: "Built the GTM Brain system and automatic updates for current materials",
+      tags: ["Project Improvement"],
+      background: "Intro decks, industry strategies and contact messages used in sales differed from person to person.",
+      problem:
+        "After lead - RD, customers heard different messages, which lowered conversion and led to lower revenue. One member's performance was not learned by the rest of the team. Team results did not improve and the revenue target was missed.",
+      process: [
+        "Understanding current work — Looked at how consultants worked to pin down the problems. Found missed material updates, different sources used for industry research, and attachment to existing strategies. Found new messages were poorly understood, with little effort to learn them",
+        "Requirements and ontology structure — Required messages added through guides, outdated data blocked from input, company strategy messages filled in automatically, key messages managed by industry, objection-handling messages. Mapped how the databases link and reference each other, and which are required, connected and extensible",
+        "Testing and build — Built a way to gather existing materials with Day ai, Claude Code and Notion and Slack MCP. Dry-ran data loading and the automatic update process: updated materials, Slack messages, Notion database updates, learning messages from deals won in Day ai. Set rules for automatic updates and judgement. Tested and built the system around canonical data: outdated material cannot be entered; strategy suggestions by industry and common messages by customer need",
+      ],
+      fullResult:
+        "The ontology unified sales strategy and assets. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning.",
+    },
+  },
   {
     id: "proj-flex-3",
     title: "고객사 대상 설문 발송 툴 기획 및 개발",
@@ -645,6 +708,118 @@ export const projectsData: Project[] = [
         "Inquiry data now feeds product improvement, and a better bot resolution rate lets customers find answers outside support hours. 62% of VOC was reflected in H1, and the bot's resolution rate improved by 13%.",
     },
   },
+  // PERSONAL: Side Projects section, not an employer
+  {
+    id: "proj-personal-1",
+    title: "안드로이드 런처 앱 기획 및 출시",
+    company: "personal",
+    period: "2026.08 – 현재",
+    summary:
+      "쿼티 스마트폰에 특화된 기능을 바탕으로 런처 앱을 기획하고 개발했습니다. Play Store 정식 출시를 통한 앱 수익화가 목표입니다.",
+    role: "개인 프로젝트",
+    result: "Q search Launcher 개발, Play Store 비공개 테스트 진행 중",
+    tags: ["앱 기획 및 출시"],
+    background:
+      "다양한 쿼티 스마트폰이 다시 나오고 있습니다. 폼팩터의 한계로 기존 런처는 불편했고, 기본 앱은 쿼티 키보드 하드웨어를 활용하지 못했습니다.",
+    process: [
+      "조사 — 레퍼런스 체크. Windows PowerToys, macOS Spotlight 기능 조사. 쿼티 스마트폰 minimal phone OS 데모 기능을 바탕으로 기능 조사. Android 접근성 기능과 홈 런처로 구현할 수 있는 기능 조사",
+      "기획 — 서비스 니즈와 화면 레이아웃 기능 정리: 기능 요청 사항, 메뉴 트리, 서비스 애니메이션. 유료화를 고려해 무료 기능과 유료 기능 분리",
+      "구현 및 테스트 — Claude Code로 앱 개발 및 테스트. GSD 스킬로 페이즈 단위 기획, 설계, 구현. 페이즈별 테스트와 백로그 관리. 실기기 실사용 테스트 후 개선사항을 정리해 페이즈로 구현",
+    ],
+    fullResult: "Q search Launcher 앱을 개발했고, Play Store 비공개 테스트를 진행하고 있습니다.",
+    notionUrl: "https://app.notion.com/p/4298937a33b18017a159c07c84751083",
+    en: {
+      title: "Android Launcher App: Planning and Release",
+      period: "2026.08 – Present",
+      summary:
+        "Planned and built a launcher app around features suited to QWERTY smartphones. The goal is to monetise it through a full Play Store release.",
+      role: "Personal project",
+      result: "Built Q search Launcher; closed testing on Play Store in progress",
+      tags: ["App Planning and Release"],
+      background:
+        "Many QWERTY smartphones are coming back. Their form factor makes existing launchers awkward, and stock apps do not use the hardware keyboard.",
+      process: [
+        "Research — Checked references. Looked at Windows PowerToys and macOS Spotlight. Studied features from the minimal phone OS demo for QWERTY phones. Looked at what Android accessibility features and a home launcher can do",
+        "Planning — Listed service needs and screen layout features: feature requests, menu tree, animations. Split features into free and paid with monetisation in mind",
+        "Build and test — Built and tested the app with Claude Code. Planned, designed and built phase by phase with the GSD skill. Tested each phase and kept a backlog. Used it on a real device, listed improvements and built them as phases",
+      ],
+      fullResult: "Built the Q search Launcher app; closed testing on Play Store is in progress.",
+    },
+  },
+  {
+    id: "proj-personal-2",
+    title: "주식 자동 매수, 매도 로직 및 프로그램 기획 / 개발",
+    company: "personal",
+    period: "2026.10 – 2026.11",
+    summary:
+      "로직 기반 주식 매수·매도 주문을 자동화했습니다. 보유 수량, 잔고, 평단에 따라 주문이 달라지고, 체결 여부 수집과 수익률 계산도 자동으로 합니다.",
+    role: "개인 프로젝트",
+    result: "로직 매수, 매도 완전 자동화로 관여 필요성 0%",
+    tags: ["서비스 기획 및 자동 로직 구현"],
+    background:
+      "특정 프로젝트로 주식을 매수, 매도하면서 로직에 따른 반복 주문이 매일 발생했습니다. Open API를 제공하는 증권사도 늘었습니다.",
+    process: [
+      "조사 — Open API 기능 제공 범위 확인: 주문(일반 주문, LOC 주문), 보유 수량, 시초가, 종가",
+      "기획 — 종목, 예산, 현재 평단가 등을 입력하고 관리하는 프로젝트 입력 페이지. 보안을 위해 로컬 서버 기반으로 기획. 안전성을 위해 주문 시도 시 금액을 안내하고 승인 / 거부하는 시스템",
+      "구현 및 테스트 — Claude Code로 로직 구현. 로컬 실행을 위해 bat 실행 파일로 구현. API 키는 .env로 관리하고 Claude에 제공하지 않음. 승인 / 거절에 텔레그램 봇 활용. 최초 주문 시 정확도를 확인하고, 오류 시 오주문을 막는 안전장치 구현 및 테스트. 자동 주문과 체결 결과 안내에 ntfy 서버 메시지 테스트",
+    ],
+    fullResult: "로직 매수, 매도를 완전히 자동화해 관여 필요성 0%를 달성했습니다. 현재도 계속 쓰고 있습니다.",
+    notionUrl: "https://app.notion.com/p/4298937a33b1802e816ce1279e139fb1",
+    en: {
+      title: "Automated Stock Trading Logic and Program",
+      summary:
+        "Automated rule-based buy and sell orders. Orders change with holdings, balance and average price, and fills and returns are collected and calculated automatically.",
+      role: "Personal project",
+      result: "Rule-based buying and selling fully automated; 0% manual involvement",
+      tags: ["Service Planning and Automation Logic"],
+      background:
+        "Running a specific trading plan meant repeated rule-based orders every day. More brokers now offer an Open API.",
+      process: [
+        "Research — Checked what the Open API covers: orders (regular and LOC), holdings, opening and closing prices",
+        "Planning — An input page to enter and manage stock, budget and current average price. Local-server design for security. For safety, each order shows its amount and waits for approval or rejection",
+        "Build and test — Built the logic with Claude Code, packaged as a .bat file to run locally. API keys kept in .env and not given to Claude. Telegram bot for approve / reject. Checked accuracy on the first order, and built and tested a safeguard against wrong orders on error. Tested ntfy server messages for order and fill notices",
+      ],
+      fullResult: "Rule-based buying and selling is fully automated, with 0% manual involvement. Still in use.",
+    },
+  },
+  {
+    id: "proj-personal-3",
+    title: "AI 활용 대시보드 구현 및 업무 프로세스 개선",
+    company: "personal",
+    period: "2026.10 – 2026.11",
+    summary:
+      "월간 보고용 데이터를 수집하고 가공하는 데 리소스가 많이 들었습니다. Claude Code로 데이터 가공 구조와 보고에 필요한 대시보드를 만들었습니다.",
+    role: "개인 프로젝트 (다른 회사 재직자의 업무 개선 지원)",
+    result: "업무 시간 50% 단축, 데이터 정확도 100% 유지",
+    tags: ["대시보드 구축 및 전환"],
+    background:
+      "월간 보고에 필요한 데이터를 수집하고 가공하는 데 리소스가 많이 들었습니다. 스프레드시트로 만든 대시보드는 가시성이 떨어졌습니다.",
+    process: [
+      "조사 — 데이터 수집, 입력, 가공, 분석으로 이어지는 업무 흐름 파악. 대시보드에 필요한 데이터 범위, 주요 기능, 차트 확인",
+      "기획 — Claude Code로 데이터 가공 구조 기획. 실제 업무 데이터는 쓰지 않고 가상 데이터로 데이터 구조 변환 기획. 탭 전환, 노출 차트 등 대시보드 레이아웃 기획",
+      "구현 및 테스트 — Claude Code 스킬로 대시보드 구현. 대시보드 스킬을 만들고 slop 표현 삭제. 가상 데이터로 대시보드를 구현한 뒤 테스트",
+    ],
+    fullResult:
+      "업무 시간이 50% 줄었고, 데이터 정확도는 이전 업무와 같은 100%를 유지했습니다. 대시보드 가시성이 좋아져 보고 자료의 정확도와 가시성이 높아졌고, 부족한 부분에 대한 대응 플랜을 세우기 쉬워졌습니다.",
+    notionUrl: "https://app.notion.com/p/4298937a33b180579584e554f91607fb",
+    en: {
+      title: "AI-Built Dashboard and Workflow Improvement",
+      summary:
+        "Collecting and preparing data for monthly reports took a lot of effort. Built the data-processing structure and the reporting dashboard with Claude Code.",
+      role: "Personal project (helping someone at another company improve their work)",
+      result: "Work time cut by 50%, data accuracy kept at 100%",
+      tags: ["Dashboard Build and Migration"],
+      background:
+        "Collecting and preparing data for monthly reports took a lot of effort. A spreadsheet dashboard was hard to read.",
+      process: [
+        "Research — Mapped the flow from collecting and entering data to processing and analysis. Confirmed the data range, key functions and charts the dashboard needed",
+        "Planning — Planned the data-processing structure with Claude Code. Used mock data, not real work data, to plan the structure conversion. Planned the layout: tabs and which charts to show",
+        "Build and test — Built the dashboard with a Claude Code skill. Made a dashboard skill and removed slop phrasing. Built with mock data, then tested",
+      ],
+      fullResult:
+        "Work time fell by 50% and data accuracy stayed at 100%, as before. A clearer dashboard made the reports more accurate and easier to read, and made it easier to plan for gaps.",
+    },
+  },
 ];
 
 /**
@@ -670,10 +845,12 @@ export const companyLabels: Record<CompanyKey, string> = {
   flex: "플렉스",
   jarvis: "자비스앤빌런즈",
   midas: "마이다스인",
+  personal: "사이드 프로젝트",
 };
 
 export const companyLabelsEn: Record<CompanyKey, string> = {
   flex: "Flex",
   jarvis: "Jarvis & Villains",
   midas: "Midas-in",
+  personal: "Side Project",
 };

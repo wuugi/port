@@ -6,6 +6,7 @@ export interface UiStrings {
   aboutHeading: string;
   careerHeading: string;
   projectsHeading: string;
+  sideProjectsHeading: string;
   skillsHeading: string;
   contactHeading: string;
   name: string;
@@ -43,6 +44,7 @@ export const ui: Record<Lang, UiStrings> = {
     aboutHeading: "자기소개",
     careerHeading: "경력 사항",
     projectsHeading: "프로젝트",
+    sideProjectsHeading: "사이드 프로젝트",
     skillsHeading: "기술 스택 & 역량",
     contactHeading: "연락하기",
     name: "이름",
@@ -78,6 +80,7 @@ export const ui: Record<Lang, UiStrings> = {
     aboutHeading: "About Me",
     careerHeading: "Career",
     projectsHeading: "Projects",
+    sideProjectsHeading: "Side Projects",
     skillsHeading: "Skills & Capabilities",
     contactHeading: "Get in Touch",
     name: "Name",
@@ -118,6 +121,7 @@ export function tProject(project: Project, lang: Lang): Project {
     return {
       ...project,
       title: e.title,
+      period: e.period ?? project.period,
       summary: e.summary,
       role: e.role,
       result: e.result,

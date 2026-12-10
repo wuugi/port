@@ -1,8 +1,11 @@
-export type CompanyKey = "flex" | "jarvis" | "midas";
+/** "personal" is not an employer: those projects render in the Side Projects section. */
+export type CompanyKey = "flex" | "jarvis" | "midas" | "personal";
 export type Lang = "ko" | "en";
 
 export interface ProjectTranslation {
   title: string;
+  /** Only when the period carries words, e.g. "현재". */
+  period?: string;
   summary: string;
   role: string;
   result: string;
@@ -28,6 +31,9 @@ export interface PersonTranslation {
 export interface CareerItem {
   company: string;
   companyKey: CompanyKey;
+  /** Job title, when one company has more than one entry. Same in both languages. */
+  role?: string;
+  /** "2026.1" alone means ongoing; a closed span is "2026.1 – 2026.11". */
   period: string;
   tasks: string[];
   en?: CareerTranslation;
@@ -81,4 +87,4 @@ export interface PersonInfo {
   en?: PersonTranslation;
 }
 
-export type ActivePanel = "about" | "career" | "projects" | "skills" | "contact";
+export type ActivePanel = "about" | "career" | "projects" | "side" | "skills" | "contact";

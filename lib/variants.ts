@@ -35,7 +35,7 @@ const configs: Record<Variant, VariantConfig> = {
         "I have moved repetitive data-monitoring work from people to agents and automation tools, and checked with data that the results actually hold. I have also built agents that go beyond fixed workflows, troubleshooting and improving on their own.\n\n" +
         "I separate what AI should handle from what people need to focus on, so problems get solved and operations stay stable.",
     },
-    projectOrder: ["proj-flex-4", "proj-flex-3", "proj-flex-1", "proj-flex-2"],
+    projectOrder: ["proj-flex-5", "proj-flex-4", "proj-flex-3", "proj-flex-1", "proj-flex-2"],
     extraTags: {
       "proj-flex-4": { ko: ["AI 에이전트"], en: ["AI Agent"] },
       "proj-flex-3": { ko: ["자동화"], en: ["Automation"] },

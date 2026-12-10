@@ -56,6 +56,9 @@ export default function PortfolioV1({ variant = "default" }: { variant?: Variant
         <section id="projects" className="scroll-mt-20 mt-16 sm:mt-20 pt-10 border-t border-[var(--border)]">
           <ProjectsPanel variant={variant} />
         </section>
+        <section id="side" className="scroll-mt-20 mt-16 sm:mt-20 pt-10 border-t border-[var(--border)]">
+          <ProjectsPanel variant={variant} side />
+        </section>
         <section id="skills" className="scroll-mt-20 mt-16 sm:mt-20 pt-10 border-t border-[var(--border)]">
           <SkillsPanel />
         </section>

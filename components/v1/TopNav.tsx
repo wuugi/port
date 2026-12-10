@@ -14,6 +14,7 @@ const navItems: { key: ActivePanel; label: string }[] = [
   { key: "about", label: "About" },
   { key: "career", label: "Career" },
   { key: "projects", label: "Projects" },
+  { key: "side", label: "Side Projects" },
   { key: "skills", label: "Skills" },
   { key: "contact", label: "Contact" },
 ];

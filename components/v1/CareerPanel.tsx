@@ -21,13 +21,14 @@ function CareerEntry({
   t: UiStrings;
 }) {
   const [expanded, setExpanded] = useState(false);
-  const isCurrent = item.companyKey === "flex";
+  const isCurrent = !item.period.includes("–");
   const hidden = item.tasks.length - 3;
 
   return (
     <li className="grid grid-cols-1 sm:grid-cols-[13rem_1fr] gap-1.5 sm:gap-8 py-8 first:pt-0 last:pb-0 border-t border-[var(--rule)] first:border-t-0">
       <div>
         <h3 className="text-base sm:text-lg font-bold text-[var(--text)]">{companyName}</h3>
+        {item.role && <p className="mt-0.5 text-sm font-medium text-[var(--text)]">{item.role}</p>}
         {/* An open span is written with a dash, the way a résumé writes it.
             A pulsing "재직중" pill said the same thing in a louder register. */}
         <p className="mt-1 text-[var(--text-muted)] text-sm tabular-nums">
@@ -91,14 +92,14 @@ export default function CareerPanel() {
       <div className="flex items-baseline justify-between gap-4">
         <h2 className="text-xl font-bold text-[var(--text)]">{t.careerHeading}</h2>
         <span className="text-[var(--text-muted)] text-sm">
-          {t.totalCompanies(careerData.length)}
+          {t.totalCompanies(new Set(careerData.map((c) => c.companyKey)).size)}
         </span>
       </div>
 
       <ol className="border-t border-[var(--border)] pt-8">
         {entries.map((item) => (
           <CareerEntry
-            key={item.companyKey}
+            key={item.companyKey + (item.role ?? "")}
             item={item}
             companyName={companyName(item)}
             t={t}
