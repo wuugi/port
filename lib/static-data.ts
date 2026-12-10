@@ -20,10 +20,10 @@ export const personInfo: PersonInfo = {
   en: {
     title: "AI FDE / GTM Engineer",
     intro:
-      "Drawing on customer operations and CX work, where I defined customer problems firsthand, I work as a GTM Engineer using AI: spotting sales opportunities and passing them on, and setting and managing sales strategy.\n\n" +
-      "To use AI with stability in mind, I built an ontology and a harness. They keep data from being misused and stop outdated materials from being used. I also built a monitoring agent for the CX team's work and confirmed 20% fewer misjudgements than human review, with zero missed judgements.\n\n" +
-      "As a personal project, I released an app built with AI. Through side projects I have also done FDE work: gathering the needs of a specific job, finding the problems in how it ran, and solving them with AI. Data accuracy stayed at 100% and work time fell by 50%.\n\n" +
-      "I solve a range of problems with AI by finding the problem, planning the fix, and carrying it out with stability in mind.",
+      "In customer operations and CX work, I defined customer problems firsthand. Building on that, I work as a GTM Engineer using AI. I spot sales opportunities and pass them on, and I set and manage sales strategy.\n\n" +
+      "To make AI use reliable, I built an ontology and a harness. They keep data from being misused and stop outdated materials from being used. I also built a monitoring agent for the CX team's work and confirmed 20% fewer misjudgements than human review, with no missed verdicts.\n\n" +
+      "As a personal project, I released an app built with AI. Through side projects I have also done FDE work. I gathered the needs of a specific job, found the problems in how it ran, and solved them with AI. Data accuracy stayed at 100% and work time fell by 50%.\n\n" +
+      "I solve a range of problems with AI by finding the problem, planning the fix, and carrying it out safely.",
     education: "Kyung Hee University, Geography / Journalism & Communications",
     certifications: ["SQLD (Dec 15, 2023)"],
     languages: ["Conversational English", "OPIc IH (Sep 2026)"],
@@ -159,20 +159,20 @@ export const projectsData: Project[] = [
     en: {
       title: "GTM Brain Ontology",
       summary:
-        "Sales strategies that did not fit the company's direction, and outdated materials, kept customer communication from being unified. I set canonical data in GTM Brain and built a guideline system that blocks actions outside it.",
+        "Sales strategies off the company's direction and outdated materials kept customer messages from being unified. I set canonical data in GTM Brain, with a guideline system that blocks actions outside it.",
       role: "System planning and build",
       result: "Built the GTM Brain system and automatic updates for current materials",
       tags: ["Project Improvement"],
       background: "Intro decks, industry strategies and contact messages used in sales differed from person to person.",
       problem:
-        "After lead - RD, customers heard different messages, which lowered conversion and led to lower revenue. One member's performance was not learned by the rest of the team. Team results did not improve and the revenue target was missed.",
+        "After the lead and Relationship Development (RD) stages, customers heard different messages. This lowered conversion and led to lower revenue. One member's performance was not learned by the rest of the team. Team results did not improve and the revenue target was missed.",
       process: [
-        "Understanding current work — Looked at how consultants worked to pin down the problems. Found missed material updates, different sources used for industry research, and attachment to existing strategies. Found new messages were poorly understood, with little effort to learn them",
+        "Understanding current work — Looked at how consultants worked to pin down the problems. Found missed material updates, different sources used for industry research, and people sticking with existing strategies. Found new messages were poorly understood, with little effort to learn them",
         "Requirements and ontology structure — Required messages added through guides, outdated data blocked from input, company strategy messages filled in automatically, key messages managed by industry, objection-handling messages. Mapped how the databases link and reference each other, and which are required, connected and extensible",
-        "Testing and build — Built a way to gather existing materials with Day ai, Claude Code and Notion and Slack MCP. Dry-ran data loading and the automatic update process: updated materials, Slack messages, Notion database updates, learning messages from deals won in Day ai. Set rules for automatic updates and judgement. Tested and built the system around canonical data: outdated material cannot be entered; strategy suggestions by industry and common messages by customer need",
+        "Testing and build — Built a way to gather existing materials with Day ai, Claude Code and Notion and Slack MCP. Dry-ran data loading and the automatic update process. Checked updated materials, Slack messages and Notion database updates, and whether messages from deals won in Day ai were learned. Set rules for automatic updates and judgement. Tested and built the system around canonical data. Outdated material cannot be entered. It suggests strategy by industry and sends common messages by customer need",
       ],
       fullResult:
-        "The ontology unified sales strategy and assets. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning.",
+        "The ontology unified sales strategy and sales materials. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning.",
     },
   },
   {
@@ -208,7 +208,7 @@ export const projectsData: Project[] = [
       tags: ["Process Design", "Development"],
       background: "The company decided to run a customer satisfaction survey. The work started as a request from another team.",
       problem:
-        "Each service and owner used a different survey form, so the data was hard to combine. Respondents' companies were matched by hand, and a blank or misspelled company name meant the response could not be matched. Surveys went out through Mailchimp, so customers who had opted out of marketing could not get even an informational survey, and survey sends were mixed in with marketing send data.",
+        "Each service and owner used a different survey form, so the data was hard to combine. Respondents' companies were matched by hand, and a blank or misspelled company name meant the response could not be matched. Surveys went out through Mailchimp. Customers who had opted out of marketing could not get even an informational survey, and survey sends were mixed in with marketing send data.",
       process: [
         "Defining the problem — Found where the mapping problem came from. It was not just extra manual work: there was effectively no way to tell who had responded",
         "Comparing options — Google Forms pre-fill needs no security review and allows open API use, but needs one link per sender and lets respondents edit pre-filled values. A third-party tool can hide IDs in the link, but needs a security review and costs extra",
@@ -218,7 +218,7 @@ export const projectsData: Project[] = [
         "Final changes and release — Applied the requests and improved readability. Tested on an internal server, then released",
       ],
       fullResult:
-        "Manual mapping is gone and response mapping is fully automated. Sending in-house instead of through the CRM tool ended the blocks caused by overlap with marketing mail, and surveys now reach customers regardless of marketing consent. Results are collected in one database, ready for a data project that looks at each customer's overall status.",
+        "Manual mapping is gone and response mapping is fully automated. Sending in-house instead of through the CRM tool ended the blocks caused by overlap with marketing mail. Surveys now reach customers regardless of marketing consent. Results are collected in one database, ready for a data project that looks at each customer's overall status.",
     },
   },
   {
@@ -256,12 +256,12 @@ export const projectsData: Project[] = [
       background:
         "Prices had to rise to meet business targets, and instead of a simple increase the company moved from feature-based billing to plans.",
       problem:
-        "It was the first big billing change since launch, so customers would feel it, and some could see it as paying for features they did not use. Customers using higher-tier features faced large increases. There was also no standard process for telling customers in advance.",
+        "It was the first big billing change since launch, so customers would feel it. Some could see it as paying for features they did not use. Customers using higher-tier features faced large increases. There was also no standard process for telling customers in advance.",
       process: [
         "Plans, timing and team schedules — Confirmed the features in each plan and when the change would take effect, to build the notification process around it",
         "Edge cases — Listed cases that would break under existing policies, such as active contracts and partner services. Decided the logic for each, weighing business goals against customer experience",
         "Customer notification — Set the schedule, channel and message. Wrote and sent the terms-change email. Set up replies to email inquiries, internal notification policy and the basic workflow",
-        "Data and dashboard requests — Asked the DA team for a data link to check migration status and automate notices, and for a dashboard to check the full simulation data, then reviewed it",
+        "Data and dashboard requests — Asked the DA team for a data link to check migration status and automate notices. Also asked for a dashboard of the full simulation data, then reviewed it",
         "Annual contracts — Built an annual-contract process for SMB customers without an AM. Automated contracts and quotes. Led negotiations with customers at risk of leaving",
         "Checking anomalies — Found contracts missing from Pipedrive or the contract admin by rule and added them in bulk. Found accounts charged the wrong amount after migration in Metabase and fixed them in bulk",
       ],
@@ -303,10 +303,10 @@ export const projectsData: Project[] = [
       background:
         "AI support answers had to be checked every day for citing the wrong KB article or hallucinating. Team members took it in weekly turns.",
       problem:
-        "Review could not keep up with incoming volume, so checks often ran until 8 p.m., and whoever was on rotation left other projects for the week. A SaaS monitoring tool cost about 200,000 KRW a month and did not pay off. Manual checks also missed things, so the monitoring sometimes failed at its job.",
+        "Review could not keep up with incoming volume, so checks often ran until 8 p.m. Whoever was on rotation left other projects for the week. A SaaS monitoring tool cost about 200,000 KRW a month and did not pay off. Manual checks also missed things, so the monitoring sometimes failed at its job.",
       process: [
-        "Structuring the monitoring — Analysed the existing process and wrote it down: what to check at each step, what to do with anomalous data, and the team's criteria and guidelines",
-        "Agent knowledge base — A reviewer in the same environment as the answering model can repeat its mistakes, so a separate review agent was built in Claude Code over MCP. It learns the KB through the Intercom API and scores answers against guidelines and weights, with guidelines and its own web search to prevent hallucination",
+        "Structuring the monitoring — Analysed the existing process and wrote it down. This covered what to check at each step, what to do with anomalous data, and the team's criteria and guidelines",
+        "Agent knowledge base — A reviewer in the same environment as the answering model can repeat its mistakes. So a separate review agent was built in Claude Code over MCP. It learns the KB through the Intercom API and scores answers against guidelines and weights, with guidelines and its own web search to prevent hallucination",
         "Feedback and retraining loop — Stored monitoring feedback in a database through Notion MCP. Checked accuracy when verdicts were corrected, redesigned the criteria from the data, and reported on re-judgement and retraining",
         "Agent and team process — Automated runs on cron within session-token and sub-agent limits. The agent reads data, reinforces its verdicts, takes feedback and retrains. Set a team process for using results and giving feedback, and guidelines against hallucination when criteria change",
         "Running and checking — Answers are scored into needs-work / fair / accurate, and people review only the first two and give feedback. Feedback goes into retraining every morning. At first the agent ran alongside human review and the results were compared",
@@ -346,7 +346,7 @@ export const projectsData: Project[] = [
       tags: ["Operations Process Improvement"],
       background: "Lead-form submissions were not split into existing and prospective customers.",
       problem:
-        "Existing customers were sometimes contacted by the new-business sales team without a history check and then passed to AM, and with contact split this way AM missed upsell chances. For customers, talking to someone other than their AM before being passed on felt like nobody was looking after them.",
+        "The new-business sales team sometimes contacted existing customers without checking their history, then passed them to AM. With contact split this way, AM missed upsell chances. For customers, talking to someone other than their AM before being passed on felt like nobody was looking after them.",
       process: [
         "Messages and channels — Checked the structure and content of each action's message, the sending channels and how they were split",
         "AM needs — Sorted the information a message needs into required and optional, then designed the structure",
@@ -383,7 +383,7 @@ export const projectsData: Project[] = [
       result: "Stable operation through the main season; service improvements tracked in real time",
       tags: ["Data Processing", "Analysis"],
       process: [
-        "Metrics — Payment and refund amounts (issue refunds vs. customer-requested refunds), items awaiting processing in real time, account deletions (checking the cause on above-average days), and metrics for issues that turned critical in past seasons",
+        "Metrics — Payment and refund amounts, split into issue refunds and customer-requested refunds. Items awaiting processing in real time. Account deletions, with the cause checked on above-average days. Metrics for issues that turned critical in past seasons",
         "SQL queries — Queries for operational metrics and for monitoring known issues",
         "Dashboard and alerts — Tabs by purpose for readability. Alerts on critical issues and automatic refresh",
       ],
@@ -424,7 +424,7 @@ export const projectsData: Project[] = [
       background:
         "The service closed and reopened with each tax-filing period, and after reopening it judged eligibility on new usage rather than the customer's history.",
       problem:
-        "Customers who had paid and filed came back to check progress, found a reset screen, and took the 'not eligible' notice to mean they had been cheated out of their fee. Trust fell and negative word of mouth spread.",
+        "Customers who had paid and filed came back to check progress and found a reset screen. They took the 'not eligible' notice to mean they had been cheated out of their fee. Trust fell and negative word of mouth spread.",
       process: [
         "Defining the issue — Found that 90% of complaints came from customers told after the switch that they were not eligible. Those who could still file another year, even for a small amount, came in with questions rather than complaints",
         "Defining the affected group — Described it in database and field names rather than customer language, so engineers knew exactly who was meant",
@@ -432,7 +432,7 @@ export const projectsData: Project[] = [
         "Decision and execution — After meeting the teams involved, chose the front-end change (a logic change would need QA across all of 삼쩜삼, and time was short), aiming for end of May before the June peak. In case the release slipped, built an SQL query for affected customers and a trigger in the operations database that calls the KakaoTalk API, so customers were told first",
       ],
       fullResult:
-        "Real-time KakaoTalk notices ran from the end of April, and at the end of May the not-eligible screen got an entry point to past usage and filings that had not existed before (clicked by 10% of customers who filed the previous season). Complaints and inquiries about the issue fell 95% year on year (from the top 5% of last June's inbound categories to the bottom 5%), and the notices did more than the screen change. Outside complaints, including those to payment processors that could not handle refunds, fell 80%.",
+        "Real-time KakaoTalk notices ran from the end of April. At the end of May, the not-eligible screen got a new entry point to past usage and filings, which 10% of the previous season's filers clicked. Complaints and inquiries about the issue fell 95% year on year, from the top 5% of last June's inbound categories to the bottom 5%. The notices did more than the screen change. Outside complaints, including those to payment processors that could not handle refunds, fell 80%.",
     },
   },
   {
@@ -463,7 +463,7 @@ export const projectsData: Project[] = [
     en: {
       title: "Resolving a Critical Known Issue (Incorrect Dependant Filings)",
       summary:
-        "To catch incorrect dependant claims, a long-standing known issue, built a database of filing warnings linked to existing data, with automatic notices to affected customers and rules for inquiries and refunds.",
+        "Incorrect dependant claims were a long-standing known issue. To catch them, built a database of filing warnings linked to existing data, with automatic notices to affected customers and rules for inquiries and refunds.",
       role: "Planning and operations",
       result: "Cases needing follow-up down 25%; about 1bn KRW less financial risk",
       tags: ["Data Analysis", "Operations Handling"],
@@ -479,7 +479,7 @@ export const projectsData: Project[] = [
         "Issue dashboard — A dashboard of case rates and refund status, shared company-wide so development could respond to the trend",
       ],
       fullResult:
-        "Cases needing follow-up after incorrect filings fell 25%. Against at least 4bn KRW spent on the same issue the previous year, this cut about 1bn KRW of financial risk in refunds and covered payments. A clear rule for handling the known issue made operations steadier.",
+        "Cases needing follow-up after incorrect filings fell 25%. The same issue had cost at least 4bn KRW the previous year. This cut about 1bn KRW of financial risk in refunds and covered payments. A clear rule for handling the known issue made operations steadier.",
     },
   },
   {
@@ -555,7 +555,7 @@ export const projectsData: Project[] = [
     en: {
       title: "Back-Office Improvements (Logic and Features)",
       summary:
-        "Listed the back-office features that needed work, wrote initial plans, and led the work to add features the changing service needed and fix ones broken by logic errors. Shorter lead times raised operational efficiency by 50%.",
+        "Listed the back-office features that needed work and wrote initial plans. Then led the work to add features the changing service needed and fix ones broken by logic errors. Shorter lead times raised operational efficiency by 50%.",
       role: "Back-office improvement planning and leading the work",
       result: "Operational efficiency up 50%; back-end and operations time freed",
       tags: ["Service Improvement"],
@@ -630,7 +630,7 @@ export const projectsData: Project[] = [
       tags: ["Operations Monitoring"],
       process: [
         "Reviewing questions — Defined the metrics to collect, removed unneeded questions, kept what other teams wanted and cut or shortened the rest",
-        "Metrics — NPS (share of high scores minus share of low scores), CES (ease of use, as an average) and intent to use again (as a sign of trust)",
+        "Metrics — NPS: share of high scores minus share of low scores. CES: ease of use, as an average. Intent to use again, as a sign of trust",
         "Dashboard — Built with R shinydashboard and deployed as a site used across the company",
       ],
       fullResult: "Cutting the survey from an average of 10 questions to 5 raised the response rate. Pain points found on the dashboard lifted the resolution rate 50% year on year.",
