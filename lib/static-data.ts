@@ -8,7 +8,7 @@ export const personInfo: PersonInfo = {
   phone: "010-2515-5238",
   // Authored in Notion (About page, rewritten by the author 2026-12-10). Paragraphs are split on a blank line.
   intro:
-    "고객 운영과 CX 업무를 맡으며 고객 문제를 직접 정의해 온 경험을 바탕으로 AI 활용 GTM Engineer로 영업 기회를 포착해 전달하고, 영업 전략을 수립·관리하고 있습니다.\n\n" +
+    "서비스 운영과 CX 업무를 맡으며 고객 문제를 직접 정의해 온 경험을 바탕으로 AI 활용 GTM Engineer로 영업 기회를 포착해 전달하고, 영업 전략을 수립·관리하고 있습니다.\n\n" +
     "AI를 안정성을 고려하여 활용할 수 있도록 온톨로지와 하네스를 구축했습니다. 이를 통해 데이터 오사용과 outdate 자료 이용을 막았습니다. 또한 CX팀 업무 간 모니터링 에이전트를 구축하여 사람 검수 대비 오판단 20% 감소, 판정 누락 0건을 확인했습니다.\n\n" +
     "개인 프로젝트로 AI를 이용한 앱 출시를 진행했습니다. 뿐만 아니라 개인 사이드 프로젝트를 통해 특정 업무의 니즈를 수집, 진행하는 프로세스의 문제를 파악해 AI를 활용하여 이를 해결하는 FDE 업무도 진행했습니다. 이를 통해 데이터 정확도는 100% 유지, 업무 시간을 50% 감소시켰습니다.\n\n" +
     "문제 파악과 해결 방법 기획, 안정성을 고려하여 실행하는 실행력을 바탕으로 AI를 활용한 다양한 문제를 해결하고 있습니다.",
@@ -20,7 +20,7 @@ export const personInfo: PersonInfo = {
   en: {
     title: "AI FDE / GTM Engineer",
     intro:
-      "In customer operations and CX work, I defined customer problems firsthand. Building on that, I work as a GTM Engineer using AI. I spot sales opportunities and pass them on, and I set and manage sales strategy.\n\n" +
+      "In service operations and CX work, I defined customer problems firsthand. Building on that, I work as a GTM Engineer using AI. I spot sales opportunities and pass them on, and I set and manage sales strategy.\n\n" +
       "To make AI use reliable, I built an ontology and a harness. They keep data from being misused and stop outdated materials from being used. I also built a monitoring agent for the CX team's work and confirmed 20% fewer misjudgements than human review, with no missed verdicts.\n\n" +
       "As a personal project, I released an app built with AI. Through side projects I have also done FDE work. I gathered the needs of a specific job, found the problems in how it ran, and solved them with AI. Data accuracy stayed at 100% and work time fell by 50%.\n\n" +
       "I solve a range of problems with AI by finding the problem, planning the fix, and carrying it out safely.",
