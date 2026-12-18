@@ -154,7 +154,7 @@ export const projectsData: Project[] = [
       "시스템 테스트 및 구현 — Day ai, Claude Code, Notion·Slack MCP 등으로 기존 자료 취합 방안 구축. 데이터 적재와 자동 업데이트 프로세스 드라이런 테스트: 업데이트 자료, 슬랙 메시지, 노션 데이터베이스 업데이트, Day ai 딜 전환 성공 시 메시지 학습 확인. 자동 업데이트 및 판정 기준 설정. 정본 데이터 활용 시스템 테스트 및 구축: outdate 자료 입력 불가, 산업별 전략 제안과 고객 니즈별 공통 메시지 전달",
     ],
     fullResult:
-      "온톨로지 구축으로 영업 전략과 자산을 통일했습니다. objection 대응과 제품 기능 질문에 동일한 기준 구조를 설정했습니다. 자동 학습 구조로 자료를 최신 상태로 유지합니다. outdated 데이터를 사용하지 않고 주요 회사 전략에 맞춰 영업을 준비해, RD to close 전환율이 5%에서 15%로 올랐습니다. 오안내, 미허용 프로모션 안내 등으로 고객 신뢰가 떨어지는 문제는 0건으로 줄었습니다.",
+      "온톨로지 구축으로 영업 전략과 자산을 통일했습니다. objection 대응과 제품 기능 질문에 동일한 기준 구조를 설정했습니다. 자동 학습 구조로 자료를 최신 상태로 유지합니다. 제품별 가격 정보, 견적서 양식 등의 파편화 문제를 해결해 영업 활동 효율성을 높였습니다. outdated 데이터를 사용하지 않고 주요 회사 전략에 맞춰 영업을 준비해, RD to close 전환율이 5%에서 15%로 올랐습니다. 오안내, 미허용 프로모션 안내 등으로 고객 신뢰가 떨어지는 문제는 0건으로 줄었습니다.",
     notionUrl: "https://app.notion.com/p/4268937a33b180c78519c7c2afd57307",
     en: {
       title: "GTM Brain Ontology",
@@ -172,7 +172,7 @@ export const projectsData: Project[] = [
         "Testing and build — Built a way to gather existing materials with Day ai, Claude Code and Notion and Slack MCP. Dry-ran data loading and the automatic update process. Checked updated materials, Slack messages and Notion database updates, and whether messages from deals won in Day ai were learned. Set rules for automatic updates and judgement. Tested and built the system around canonical data. Outdated material cannot be entered. It suggests strategy by industry and sends common messages by customer need",
       ],
       fullResult:
-        "The ontology unified sales strategy and sales materials. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning. With no outdated data in use and sales prepared around the company's main strategy, RD-to-close conversion rose from 5% to 15%. Cases where wrong information or unapproved promotions hurt customer trust fell to 0.",
+        "The ontology unified sales strategy and sales materials. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning. Product pricing and quote templates are no longer scattered, which made sales work more efficient. With no outdated data in use and sales prepared around the company's main strategy, RD-to-close conversion rose from 5% to 15%. Cases where wrong information or unapproved promotions hurt customer trust fell to 0.",
     },
   },
   {
