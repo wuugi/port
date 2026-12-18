@@ -143,9 +143,9 @@ export const projectsData: Project[] = [
     summary:
       "회사 방향과 맞지 않는 영업 전략과 outdated 자료 때문에 고객 소통을 일원화할 수 없었습니다. GTM Brain으로 정본 데이터를 정립하고, 정본 외 액션을 금지하는 가이드라인 시스템을 구축했습니다.",
     role: "시스템 기획 및 구축",
-    result: "GTM Brain 시스템 구축, 최신화 자료 자동 업데이트 시스템 구축",
+    result: "RD to close 전환율 5% → 15%, 고객 신뢰 저하 문제 발생 0건",
     tags: ["프로젝트 개선"],
-    background: "영업에 쓰는 소개서, 산업별 전략, 컨택 메시지가 구성원마다 모두 달랐습니다.",
+    background: "영업에 활용하는 소개서, 산업별 전략, 컨택 메시지가 구성원마다 모두 달랐습니다.",
     problem:
       "리드 - RD 이후 고객에게 전달하는 메시지가 달라졌고, 전환율 저하와 매출 감소로 이어졌습니다. 특정 구성원의 퍼포먼스가 팀 전체에 학습되지 못했습니다. 팀 전체 성과가 개선되지 못해 매출 목표 달성에 실패했습니다.",
     process: [
@@ -154,14 +154,14 @@ export const projectsData: Project[] = [
       "시스템 테스트 및 구현 — Day ai, Claude Code, Notion·Slack MCP 등으로 기존 자료 취합 방안 구축. 데이터 적재와 자동 업데이트 프로세스 드라이런 테스트: 업데이트 자료, 슬랙 메시지, 노션 데이터베이스 업데이트, Day ai 딜 전환 성공 시 메시지 학습 확인. 자동 업데이트 및 판정 기준 설정. 정본 데이터 활용 시스템 테스트 및 구축: outdate 자료 입력 불가, 산업별 전략 제안과 고객 니즈별 공통 메시지 전달",
     ],
     fullResult:
-      "온톨로지 구축으로 영업 전략과 자산을 통일했습니다. objection 대응과 제품 기능 질문에 동일한 기준 구조를 설정했습니다. 자동 학습 구조로 자료가 최신 상태로 유지됩니다.",
+      "온톨로지 구축으로 영업 전략과 자산을 통일했습니다. objection 대응과 제품 기능 질문에 동일한 기준 구조를 설정했습니다. 자동 학습 구조로 자료를 최신 상태로 유지합니다. outdated 데이터를 사용하지 않고 주요 회사 전략에 맞춰 영업을 준비해, RD to close 전환율이 5%에서 15%로 올랐습니다. 오안내, 미허용 프로모션 안내 등으로 고객 신뢰가 떨어지는 문제는 0건으로 줄었습니다.",
     notionUrl: "https://app.notion.com/p/4268937a33b180c78519c7c2afd57307",
     en: {
       title: "GTM Brain Ontology",
       summary:
         "Sales strategies off the company's direction and outdated materials kept customer messages from being unified. I set canonical data in GTM Brain, with a guideline system that blocks actions outside it.",
       role: "System planning and build",
-      result: "Built the GTM Brain system and automatic updates for current materials",
+      result: "RD-to-close conversion up from 5% to 15%; customer trust issues down to 0",
       tags: ["Project Improvement"],
       background: "Intro decks, industry strategies and contact messages used in sales differed from person to person.",
       problem:
@@ -172,7 +172,7 @@ export const projectsData: Project[] = [
         "Testing and build — Built a way to gather existing materials with Day ai, Claude Code and Notion and Slack MCP. Dry-ran data loading and the automatic update process. Checked updated materials, Slack messages and Notion database updates, and whether messages from deals won in Day ai were learned. Set rules for automatic updates and judgement. Tested and built the system around canonical data. Outdated material cannot be entered. It suggests strategy by industry and sends common messages by customer need",
       ],
       fullResult:
-        "The ontology unified sales strategy and sales materials. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning.",
+        "The ontology unified sales strategy and sales materials. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning. With no outdated data in use and sales prepared around the company's main strategy, RD-to-close conversion rose from 5% to 15%. Cases where wrong information or unapproved promotions hurt customer trust fell to 0.",
     },
   },
   {
@@ -187,17 +187,17 @@ export const projectsData: Project[] = [
     tags: ["프로세스 기획", "개발"],
     background: "고객 만족도 설문을 진행하기로 했고, 다른 부서의 요청으로 시작한 프로젝트입니다.",
     problem:
-      "서비스와 담당자마다 설문지 구성이 달라 데이터를 하나로 맞추기 어려웠습니다. 응답자의 소속 법인은 사람이 직접 매칭했는데, 법인명을 비우거나 잘못 쓰면 매칭할 수 없는 응답이 생겼습니다. 발송은 메일침프로 해서 마케팅 수신을 거부한 고객에게는 정보성 설문도 보낼 수 없었고, 마케팅 발송 데이터와 설문 발송 데이터가 섞였습니다.",
+      "서비스와 담당자마다 설문지 구성이 달라 데이터를 하나로 맞추기 어려웠습니다. 응답자의 소속 법인은 사람이 직접 매칭했는데, 법인명이 없거나 오탈자가 있으면 매칭할 수 없는 응답이 생겼습니다. 메일침프로 발송해 마케팅 수신을 거부한 고객에게는 정보성 설문도 보낼 수 없었고, 마케팅 발송 데이터와 설문 발송 데이터가 섞였습니다.",
     process: [
-      "문제점 정의 — 데이터 매핑 문제가 어디서 생기는지 파악. 단순히 손이 많이 가는 문제가 아니라, 누가 응답했는지 사실상 알 수 없는 상태임을 확인",
-      "대안 비교 — 구글 폼 프리필은 보안 검토가 필요 없고 API를 자유롭게 쓸 수 있지만, 발송 주체별 링크가 필요하고 응답자가 프리필 값을 고칠 수 있음. 서드파티 솔루션은 ID를 링크에 숨길 수 있지만, 보안 검토와 추가 비용이 필요",
+      "문제점 정의 — 데이터 매핑 문제가 어디서 생기는지 파악. 리소스 문제뿐 아니라, 고객이 응답한 건의 데이터 파악이 사실상 불가능함을 확인",
+      "대안 비교 — 구글 폼 프리필은 보안 검토가 필요 없고 API를 자유롭게 활용할 수 있지만, 발송 주체별 링크가 필요하고 응답자가 프리필 값을 수정할 수 있음. 서드파티 솔루션은 ID를 링크에 숨길 수 있지만, 보안 검토와 추가 비용이 필요",
       "구글 폼 결정, 초기 플로우 구현 — 보안 검토 지연과 API 제약을 피하려고 구글 폼 선택. 설문 링크를 넣으면 프리필 문항 ID를 추출하고 입력값으로 링크를 만드는 사이트 기획. 설문 생성과 메일 발송을 한 사이트에 구현",
       "기술 구현 — Claude Code로 설계를 논의하고 사이트 구현. Apps Script, Activepieces, Agent Skill 연동. 로컬 테스트 후 사내 배포 솔루션으로 웹 배포",
       "부서별 프로토타입 공유, 요구사항 반영 — 사용 부서에 가이드 문서를 공유하고 전체 사용 과정을 시연해 의견 수렴. 이미지 삽입, 이미지 내 링크, 구글 메일 발송 주체 변경 기능 추가",
       "최종 수정 후 배포 — 요구사항 반영, 가독성 개선. 내부 서버에서 테스트한 뒤 사내 서버에 배포",
     ],
     fullResult:
-      "수작업 매핑이 없어지고 응답 매핑이 100% 자동화됐습니다. CRM 툴 대신 자체 발송으로 바꿔 마케팅 메시지와 겹쳐 메일이 차단되던 문제가 사라졌고, 마케팅 수신 동의와 관계없이 설문을 보낼 수 있게 됐습니다. 설문 결과를 한 DB에 모아, 고객사별 상태를 함께 보는 데이터 프로젝트로 이어갈 수 있게 됐습니다.",
+      "수작업 매핑을 없애고 응답 매핑을 100% 자동화했습니다. CRM 툴 대신 자체 발송으로 전환해 마케팅 메시지와 겹쳐 메일이 차단되던 문제를 해결했고, 마케팅 수신 동의와 관계없이 설문을 보낼 수 있습니다. 설문 결과를 통합 DB에 모아, 고객사별 통합 상태를 확인하는 데이터 프로젝트의 기반을 마련했습니다.",
     notionUrl: "https://app.notion.com/p/3ca8937a33b1806d9995d0ea5bfdcb06",
     en: {
       title: "Customer Survey Delivery Tool",
@@ -210,7 +210,7 @@ export const projectsData: Project[] = [
       problem:
         "Each service and owner used a different survey form, so the data was hard to combine. Respondents' companies were matched by hand, and a blank or misspelled company name meant the response could not be matched. Surveys went out through Mailchimp. Customers who had opted out of marketing could not get even an informational survey, and survey sends were mixed in with marketing send data.",
       process: [
-        "Defining the problem — Found where the mapping problem came from. It was not just extra manual work: there was effectively no way to tell who had responded",
+        "Defining the problem — Found where the mapping problem came from. Beyond the manual effort, it was effectively impossible to make sense of the response data",
         "Comparing options — Google Forms pre-fill needs no security review and allows open API use, but needs one link per sender and lets respondents edit pre-filled values. A third-party tool can hide IDs in the link, but needs a security review and costs extra",
         "Choosing Google Forms, first flow — Chose Google Forms to avoid security-review delays and API limits. Planned a site that takes a survey link, extracts the pre-fill field IDs and builds links from the inputs. Survey creation and mail sending sit on one site",
         "Building it — Designed and built the site with Claude Code. Connected Apps Script, Activepieces and an Agent Skill. Tested locally, then deployed on the internal hosting service",
@@ -234,17 +234,17 @@ export const projectsData: Project[] = [
     background:
       "비즈니스 목표를 위해 요금 인상이 필요했고, 단순 인상이 아니라 기능 중심에서 요금제 형태로 요금 체계를 바꾸기로 했습니다.",
     problem:
-      "서비스 런칭 후 첫 대규모 과금 변화라 고객이 크게 체감할 수 있었고, 쓰지 않는 기능에 돈을 낸다는 인식이 생길 수 있었습니다. 상위 요금제 기능을 쓰던 고객은 결제 금액이 크게 올랐습니다. 고객에게 미리 안내하는 기준 프로세스도 없었습니다.",
+      "서비스 런칭 후 첫 대규모 과금 변화라 고객이 크게 체감할 수 있었고, 사용하지 않는 기능에 요금을 낸다는 부정적인 인식이 생길 수 있었습니다. 상위 요금제 기능을 사용하던 고객은 결제 금액이 크게 올랐습니다. 고객에게 미리 안내하는 기준 프로세스도 없었습니다.",
     process: [
       "요금제 종류·변경 시점 파악, 부서별 일정 조율 — 요금제별 제공 기능 확인. 고객 안내 프로세스를 만들기 위해 변경 시점 파악",
-      "엣지 케이스 체크 — 유효 계약, 파트너 서비스처럼 기존 정책을 그대로 두면 문제가 생기는 케이스 정리. 비즈니스 목표와 고객 경험 사이에서 케이스별 적용 로직 결정",
+      "엣지 케이스 체크 — 유효 계약, 파트너 서비스처럼 기존 정책을 유지하면 문제가 발생할 수 있는 케이스 정리. 비즈니스 목표와 고객 경험 사이에서 케이스별 적용 로직 결정",
       "고객 안내 프로세스 결정 — 안내 일정, 방법, 메시지 설정. 이용 약관 변경 안내 메일 작성·발송. 메일 문의 회신 프로세스, 안내 내부 정책, 기본 안내 워크플로우 설정",
       "데이터 연동·대시보드 협업 요청 — 요금제 전환 정보 확인과 안내 자동화를 위해 DA팀에 데이터 연동 요청. 전체 시뮬레이션 데이터 검증용 대시보드 제작을 요청하고 검증",
       "연간 계약 프로세스 설정 — AM이 담당하지 않는 SMB 고객 대상 연간 계약 프로세스 구축. 계약서·견적서 생성 자동화. 이탈 위험 고객 협상 리드",
-      "이상 데이터 확인 — Pipedrive나 계약 관리 어드민에 빠진 계약을 로직으로 찾아 일괄 반영. 전환 후 금액이 잘못 들어간 고객을 Metabase로 찾아 일괄 처리",
+      "이상 데이터 확인 — Pipedrive에는 등록됐지만 계약 관리 어드민에는 누락된 계약을 로직으로 찾아 일괄 반영. 전환 후 금액이 잘못 들어간 고객을 Metabase로 찾아 일괄 처리",
     ],
     fullResult:
-      "레거시 코드 때문에 전환 중 생긴 문제들을 엣지 케이스별로 직접 검토하고 변경 로직을 확정했습니다. 약관 변경을 미리 안내한 뒤 요금제 전환을 마쳤고, NDR은 118%로 올랐습니다. 이탈 위험 고객을 연간 계약으로 전환해 선납금 약 0.5억 원을 받았고, 이탈율은 10% 이하로 유지했습니다.",
+      "레거시 코드 때문에 전환 중 생긴 문제들을 엣지 케이스별로 직접 검토하고 변경 로직을 확정했습니다. 약관 변경을 미리 안내한 뒤 요금제 전환을 마쳤고, NDR은 118%로 올랐습니다. 이탈 위험 고객을 연간 계약으로 전환해 선납금 약 0.5억 원을 확보했고, 이탈율은 10% 이하로 유지했습니다.",
     notionUrl: "https://app.notion.com/p/36b8937a33b180cc8f31f3cd9919dd82",
     en: {
       title: "Pricing Plan Migration",
@@ -263,7 +263,7 @@ export const projectsData: Project[] = [
         "Customer notification — Set the schedule, channel and message. Wrote and sent the terms-change email. Set up replies to email inquiries, internal notification policy and the basic workflow",
         "Data and dashboard requests — Asked the DA team for a data link to check migration status and automate notices. Also asked for a dashboard of the full simulation data, then reviewed it",
         "Annual contracts — Built an annual-contract process for SMB customers without an AM. Automated contracts and quotes. Led negotiations with customers at risk of leaving",
-        "Checking anomalies — Found contracts missing from Pipedrive or the contract admin by rule and added them in bulk. Found accounts charged the wrong amount after migration in Metabase and fixed them in bulk",
+        "Checking anomalies — Found contracts registered in Pipedrive but missing from the contract admin by rule and added them in bulk. Found accounts charged the wrong amount after migration in Metabase and fixed them in bulk",
       ],
       fullResult:
         "Reviewed each edge case that legacy code caused during migration and settled the change logic. Terms changes were announced in advance and the migration was completed; NDR rose to 118%. Moving at-risk customers to annual contracts brought in about 50m KRW in prepayments, and churn stayed under 10%.",
@@ -275,23 +275,23 @@ export const projectsData: Project[] = [
     company: "flex",
     period: "2026.04 – 2026.05",
     summary:
-      "사람이 하던 AI 상담 답변 검수를 AI 에이전트가 판단하도록 바꿨습니다. 검수가 더 빠르고 정확해졌고, 모니터링에 쓰던 시간을 주요 프로젝트로 돌렸습니다.",
+      "사람이 하던 AI 상담 답변 검수를 AI 에이전트가 판단하도록 바꿨습니다. 검수가 더 빠르고 정확해졌고, 모니터링 리소스를 주요 프로젝트에 활용했습니다.",
     role: "프로세스 기획 및 AI 에이전트 기획, 구성",
     result: "검수 처리 속도 50% 향상, 사람 검수 대비 오판단 20% 감소, 판정 누락 0건",
     tags: ["프로세스 개선", "고객 경험 개선"],
     background:
       "AI 상담 답변이 잘못된 KB를 참조하거나 할루시네이션을 일으키지 않는지 매일 검수해야 했습니다. 구성원이 주 단위로 돌아가며 맡았습니다.",
     problem:
-      "검수 속도가 인입 속도를 따라가지 못해 오후 8시까지 확인하는 날이 많았고, 담당자는 그 주 동안 다른 프로젝트에서 빠졌습니다. SaaS 모니터링 솔루션은 월 약 20만원이라 ROI가 맞지 않았습니다. 사람이 확인하다 보니 실수와 누락이 생겨 모니터링 목적을 달성하지 못할 때도 있었습니다.",
+      "검수 속도가 인입 속도를 따라가지 못해 오후 8시까지 확인하는 날이 많았고, 담당자는 그 주 동안 다른 프로젝트에서 빠졌습니다. SaaS 모니터링 솔루션은 월 약 20만원이라 ROI가 맞지 않았습니다. 데이터를 확인하는 과정에서 휴먼 에러와 누락이 발생해 모니터링 목적을 달성하지 못할 때도 있었습니다.",
     process: [
       "모니터링 프로세스 구조화 — 기존 모니터링 과정을 분석해 단계별 확인 항목, 이상 데이터 발견 시 조치, 팀 내 조치 기준과 가이드라인으로 정리",
-      "에이전트 KB 학습 구조 설계 — 답변 모델과 같은 환경에서 검수하면 같은 오류를 따라갈 수 있어, Claude Code에 MCP로 검수 전용 에이전트를 따로 구축. Intercom API로 KB를 학습하고 가이드라인·가중치로 판정 점수 산출. 가이드라인과 자체 웹서치로 할루시네이션 방지",
+      "에이전트 KB 학습 구조 설계 — 답변 모델과 같은 환경에서 검수하면 같은 오류를 반복할 수 있어, Claude Code에 MCP로 검수 전용 에이전트를 따로 구축. Intercom API로 KB를 학습하고 가이드라인·가중치로 판정 점수 산출. 가이드라인과 자체 웹서치로 할루시네이션 방지",
       "피드백·재학습 루프 설계 — 모니터링 결과 피드백을 Notion MCP로 DB화. 판정을 보완할 때 정확도를 체크하고, 응답 데이터로 판단 기준을 다시 설계하고, 재판단·재학습 결과를 리포트",
       "에이전트·업무 프로세스 구축 — 세션 토큰과 서브 에이전트 액션 한계를 고려해 cron으로 자동화. 데이터 판독 → 판정 보강 → 피드백 → 재학습 순으로 판단 로직을 강화하는 에이전트 구축. 결과 활용·피드백 업무 프로세스와 재학습 시 할루시네이션 방지 가이드라인 설정",
-      "운영 및 검증 — 점수로 개선 / 양호 / 정확 구간을 나누고, 개선·양호 건만 사람이 보고 판정을 피드백. 매일 아침 피드백을 재학습에 반영. 도입 초기에는 사람 검수와 함께 돌려 결과 비교",
+      "운영 및 검증 — 점수로 개선 / 양호 / 정확 구간을 나누고, 개선·양호 건만 사람이 검토하고 판정 결과를 피드백. 매일 아침 피드백을 재학습에 반영. 도입 초기에는 사람 검수와 병행 운영하며 결과 교차 비교",
     ],
     fullResult:
-      "모니터링 업무를 에이전트로 모두 대체했습니다. 검수 속도가 50% 빨라져 업무 시간 안에 전건을 처리했고, 사람 검수보다 오판단이 20% 적었으며 판정 누락은 0건이었습니다. 남은 시간을 다른 프로젝트에 투입해 리드타임을 10% 줄였습니다.",
+      "모니터링 업무를 에이전트로 모두 대체했습니다. 검수 속도가 50% 빨라져 업무 시간 안에 전건을 처리했고, 사람 검수보다 오판단이 20% 적었으며 판정 누락은 0건이었습니다. 확보한 리소스를 다른 프로젝트에 재배치해 리드타임을 10% 단축했습니다.",
     notionUrl: "https://app.notion.com/p/3d48937a33b180dda696d3440123b46e",
     en: {
       title: "Monitoring Agent: Design and Build",
@@ -321,13 +321,13 @@ export const projectsData: Project[] = [
     company: "flex",
     period: "2026.01 – 2026.02",
     summary:
-      "기존 고객과 잠재 고객을 구분하지 않던 리드 메시지에 분기 기준을 넣었습니다. 담당 AM이 자동 지정돼 중복 컨택이 줄었고, 업셀링 기회가 생겼습니다.",
+      "기존 고객과 잠재 고객을 구분하지 않던 리드 메시지에 분기 기준을 설정했습니다. 담당 AM을 자동 지정해 불필요한 이중 컨택을 방지하고, 업셀링 기회를 창출했습니다.",
     role: "기획 및 테스트",
     result: "AM 담당 고객사 자동 안내, 재계약 성사",
     tags: ["운영 프로세스 개선"],
     background: "리드폼으로 들어온 고객을 기존 고객과 잠재 고객으로 나누지 않았습니다.",
     problem:
-      "기존 고객인데도 신규 영업팀이 이력 확인 없이 연락한 뒤 AM에게 넘기는 일이 있었고, 연락 창구가 나뉘면서 AM이 업셀링 기회를 놓쳤습니다. 고객 입장에서는 담당 AM이 아닌 사람과 이야기하다 넘겨지는 경험이라, 관리받지 못한다고 느낄 수 있었습니다.",
+      "기존 고객인데도 신규 영업팀이 이력 확인 없이 연락한 뒤 AM에게 이관하는 일이 있었고, 연락 창구가 나뉘면서 AM이 업셀링 기회를 놓쳤습니다. 고객은 담당 AM이 아닌 담당자와 소통한 뒤 이관되면서, 관리받지 못한다고 느낄 수 있었습니다.",
     process: [
       "메시지 내용·채널 정리 — 액션별 메시지 구조와 내용, 발송 채널, 분리 기준 확인",
       "AM 니즈 체크 — 메시지에 들어갈 정보를 필수·선택으로 나눠 구조 설계",
@@ -335,12 +335,12 @@ export const projectsData: Project[] = [
       "개발 협업 요청, QA — 기획안으로 개발을 요청하고 진행 상황 확인. PRD 배포 후 메시지 내용과 분기 테스트",
     ],
     fullResult:
-      "AM 담당 고객과 AM 배정이 필요한 고객을 따로 팔로업할 수 있게 됐습니다. 리드 메시지가 들어오면 AM이 먼저 연락해 관계를 쌓았고, 이 과정에서 챔피언을 찾아 재계약 논의를 진행해 실제 재계약을 성사시켰습니다.",
+      "AM 담당 고객과 AM 배정이 필요한 고객을 팔로업하는 체계를 구축했습니다. 리드 메시지가 들어오면 AM이 먼저 연락해 관계를 쌓았고, 이 과정에서 챔피언을 찾아 재계약 논의를 진행해 실제 재계약을 성사시켰습니다.",
     notionUrl: "https://app.notion.com/p/3498937a33b180d1a478ce45a805aa56",
     en: {
       title: "Lead Message Channel Routing",
       summary:
-        "Added routing rules to lead messages that did not separate existing from prospective customers. The assigned AM is now set automatically, which cut double contact and opened upsell chances.",
+        "Added routing rules to lead messages that did not separate existing from prospective customers. The assigned AM is now set automatically, which prevents double contact and opens upsell chances.",
       role: "Planning and testing",
       result: "Automatic notice to the assigned AM's accounts; a renewal closed",
       tags: ["Operations Process Improvement"],
@@ -354,7 +354,7 @@ export const projectsData: Project[] = [
         "Engineering request and QA — Requested the build from the plan and followed progress. Tested message content and routing after production release",
       ],
       fullResult:
-        "Customers with an AM and those needing one can now be followed up separately. When a lead message arrives the AM reaches out first; through that contact the AM found the champion, pursued the renewal and closed it.",
+        "Set up a follow-up process for customers with an AM and those needing one. When a lead message arrives the AM reaches out first; through that contact the AM found the champion, pursued the renewal and closed it.",
     },
   },
 
@@ -364,14 +364,14 @@ export const projectsData: Project[] = [
     title: "서비스 모니터링 대시보드 제작",
     company: "jarvis",
     period: "2025.04 – 2025.06",
-    summary: "서비스 주요 지표를 보는 데이터 대시보드를 만들고, 이를 보며 주요 이슈에 빠르게 대응했습니다.",
+    summary: "서비스 주요 지표를 보는 데이터 대시보드를 만들고, 이를 바탕으로 주요 이슈에 빠르게 대응했습니다.",
     role: "기획 및 운영",
     result: "메인 시즌 안정적인 서비스 운영, 서비스 개선 사항 실시간 파악",
     tags: ["데이터 가공", "분석"],
     process: [
       "운영 필요 지표 선정 — 결제·환불 금액(이슈 환불과 고객 요청 환불 비교), 처리 필요 건 실시간 데이터, 탈퇴 유저 추이(평균 이상일 때 사유 확인), 매 시즌 크리티컬했던 이슈의 재발 모니터링 지표",
       "SQL 쿼리 빌드 — 운영 지표 쿼리와 노운 이슈 모니터링 쿼리 작성",
-      "대시보드 제작, 알럿 설정 — 보기 쉽게 목적별 탭으로 구성. 크리티컬 이슈 알럿과 자동 리프레시 설정",
+      "대시보드 제작, 알럿 설정 — 가시성을 고려해 목적별 탭으로 구성. 크리티컬 이슈 알럿과 자동 리프레시 설정",
     ],
     fullResult:
       "메인 시즌 동안 서비스를 안정적으로 운영했고, 개선이 필요한 부분을 실시간으로 확인했습니다. 대시보드로 처리할 건수와 일정을 파악했고, 주요 이슈 현황을 보며 대응 방안과 개선 방향을 정했습니다.",
@@ -408,8 +408,8 @@ export const projectsData: Project[] = [
     process: [
       "이슈 상황 정의 — 불만의 90%가 전환 후 '대상자 아님' 안내를 받은 고객임을 확인. 소액이라도 다른 연도 신고가 가능한 고객은 불만이 아니라 문의로 들어옴",
       "대상자 구체화 — 개발자와 정확히 소통하려고 대상을 고객 언어가 아닌 DB명·속성명으로 정의",
-      "개선 방향 기획 — 메인 시즌(5월)까지 남은 기간과 개발·PD·PM 리소스를 보고 세 가지를 비교. BE 로직 수정은 근본 해결이지만 리소스가 크고 사이드 이펙트 우려. FE 화면 개선은 빠르지만 고객이 화면을 자세히 봐야 해결됨. 운영 자체 해결은 바로 실행할 수 있지만 알림톡 비용과 효율 문제",
-      "방향 결정, 실행 — 유관 부서 미팅 후 FE 개선으로 결정(로직을 고치면 삼쩜삼 전체 QA가 필요하고 시즌까지 시간이 부족). 문의가 몰리는 6월 전, 5월 말 배포 목표. 배포가 밀릴 경우에 대비해 SQL로 대상자 판단 쿼리를 만들고, 운영계 DB에 대상자가 생기면 알림톡 API가 실행되는 트리거를 만들어 먼저 안내",
+      "개선 방향 기획 — 메인 시즌(5월)까지 남은 기간과 개발·PD·PM 리소스를 보고 세 가지를 비교. BE 로직 수정은 근본 해결이지만 개발 리소스가 많이 필요하고 사이드 이펙트 우려. FE 화면 개선은 빠르지만 고객이 화면을 자세히 봐야 해결됨. 운영 자체 해결은 바로 실행할 수 있지만 알림톡 비용과 효율 문제",
+      "방향 결정, 실행 — 유관 부서 미팅 후 FE 개선으로 결정(로직을 수정하면 삼쩜삼 전체 QA가 필요하고 시즌까지 시간이 부족). 문의가 몰리는 6월 전, 5월 말 배포 목표. 배포가 지연될 경우에 대비해 SQL로 대상자 판단 쿼리를 만들고, 운영계 DB에 대상자가 생기면 알림톡 API가 실행되는 트리거를 만들어 먼저 안내",
     ],
     fullResult:
       "4월 말부터 실시간 알림톡을 자동 발송했고, 5월 말에는 미대상자 화면에 원래 없던 이용 내역·신고 내역 진입점을 추가했습니다(이전 시즌 신고 고객 클릭율 10%). 같은 이슈의 불만·문의는 작년보다 95% 줄었고(작년 6월 인입 카테고리 상위 5% → 올해 하위 5%), 화면 개선보다 알림톡의 효과가 더 컸습니다. 환불 대응이 안 되는 PG사 민원 등 외부 민원은 80% 줄었습니다.",
@@ -441,7 +441,7 @@ export const projectsData: Project[] = [
     company: "jarvis",
     period: "2025.04 – 2025.05",
     summary:
-      "오래된 노운 이슈인 부양가족 오신고를 미리 잡기 위해 경고 메시지 DB를 만들어 기존 데이터와 연결하고, 대상 고객 자동 안내와 문의·환불 처리 기준을 정했습니다.",
+      "오래된 노운 이슈인 부양가족 오신고에 선제적으로 대응하기 위해 경고 메시지 DB를 만들어 기존 데이터와 연결하고, 대상 고객 자동 안내와 문의·환불 처리 기준을 정했습니다.",
     role: "기획 및 운영",
     result: "이슈 후처리 대상 25% 감소, 재정 리스크 약 10억 감소",
     tags: ["데이터 분석", "운영 처리"],
@@ -450,7 +450,7 @@ export const projectsData: Project[] = [
     problem:
       "부양가족의 소득 요건은 미리 확인할 수 없었지만, 고객은 삼쩜삼 책임이라고 주장했습니다. 불필요한 재정 손실이 생겼고, 외부 이슈로 커지면서 서비스 신뢰도가 떨어졌습니다.",
     process: [
-      "필요 데이터 확인, DB 적재 요청 — 모니터링용 신규 테이블 적재 요청. 신고 중 뜨는 경고 메시지 추출. 경고 메시지와 기존 신고 데이터를 잇는 키 값 설정",
+      "필요 데이터 확인, DB 적재 요청 — 모니터링용 신규 테이블 적재 요청. 신고 중 발생하는 경고 메시지 추출. 경고 메시지와 기존 신고 데이터를 연결하는 키 값 설정",
       "이상 데이터 추출 쿼리 — 기존 신고 데이터와 신규 테이블로 경고 메시지를 받은 대상, 연도, 유형 추출",
       "대상자 안내 메시지 — 세무서 검토로 결과가 바뀔 수 있는 고객에게 보낼 알림톡을 신고 유형별로 세 가지 버전 기획",
       "알림톡 자동 발송 — 쿼리에서 대상자가 나오면 API로 알림톡이 자동 발송되도록 트리거 설정",
@@ -458,7 +458,7 @@ export const projectsData: Project[] = [
       "이슈 모니터링 대시보드 — 대상자 발생률과 환불 여부를 보는 대시보드를 전사에 공유. 발생 추이를 보고 개발 방향을 정할 수 있게 함",
     ],
     fullResult:
-      "오신고로 후처리가 필요한 대상이 25% 줄었습니다. 같은 이슈로 작년에 최소 40억을 처리한 것을 기준으로, 환불과 대납 비용에서 약 10억의 재정 리스크를 줄였습니다. 노운 이슈를 어떻게 처리할지 기준이 생겨 서비스 운영이 안정됐습니다.",
+      "오신고로 후처리가 필요한 대상이 25% 줄었습니다. 같은 이슈로 작년에 최소 40억을 처리한 것을 기준으로, 환불과 대납 비용에서 약 10억의 재정 리스크를 줄였습니다. 노운 이슈 처리 방향을 설정해 안정적인 서비스 운영 기반을 마련했습니다.",
     notionUrl: "https://app.notion.com/p/1fc8937a33b180d59937f2a226db9d5d",
     en: {
       title: "Resolving a Critical Known Issue (Incorrect Dependant Filings)",
@@ -479,7 +479,7 @@ export const projectsData: Project[] = [
         "Issue dashboard — A dashboard of case rates and refund status, shared company-wide so development could respond to the trend",
       ],
       fullResult:
-        "Cases needing follow-up after incorrect filings fell 25%. The same issue had cost at least 4bn KRW the previous year. This cut about 1bn KRW of financial risk in refunds and covered payments. A clear rule for handling the known issue made operations steadier.",
+        "Cases needing follow-up after incorrect filings fell 25%. The same issue had cost at least 4bn KRW the previous year. This cut about 1bn KRW of financial risk in refunds and covered payments. Deciding how to handle the known issue gave operations a stable base.",
     },
   },
   {
@@ -495,17 +495,17 @@ export const projectsData: Project[] = [
     background:
       "세무 처리는 행정 지연 때문에 신고 후 약 2개월이 걸렸고, 여러 세무 플랫폼이 시장에 들어오고 있었습니다.",
     problem:
-      "삼쩜삼 탓이 아닌 세무 처리 지연인데도, 신고와 환급금 지급 사이의 시간 차에 대한 고객 불만이 계속 들어왔습니다. 경쟁사가 늘어 경쟁력도 필요했습니다.",
+      "삼쩜삼의 귀책이 아닌 세무 처리 지연인데도, 신고와 환급금 지급 사이의 시간 차에 대한 고객 불만이 계속 들어왔습니다. 경쟁사가 늘어 경쟁력 확보도 필요했습니다.",
     process: [
       "서비스 방향 기획 — 환급금을 먼저 지급할 때 회수할 수 있는 방법을 세무 행정 절차 안에서 조사하고, 서비스에 넣을 수 있는지 확인",
       "반영 방식 검토 — 전체 대상자로 열면 회수 문제가 생길 수 있어, 전체 로직 변경 대신 테스트 서비스로 임시 오픈",
       "운영 가능성·이슈 케이스 검토 — 입금 대상 판단, 입금 방법 등을 운영 인력으로 할 수 있는지 확인. 기존 환급 신고의 이슈 케이스별 대응안 마련(대응이 어려운 대상은 테스트에서 제외). BPO 전달용 서비스 플로우·대응 문서 제작. Redash로 서비스 여정과 엣지 케이스 모니터링 대시보드 제작",
       "일부 대상 운영 서버 배포 — 결제, 서비스 완료 여부, 이슈 발생 모니터링",
       "오류 발생, 수정 — 금액 계산 로직 오류를 크리티컬 이슈로 보고 서비스 진입을 임시 차단. PM·BE에 수정 요청 후 QA, 후처리 진행",
-      "테스트 결과 확인 — 지급 금액의 환수 여부 확인. 세무서 처리 방식이 국세청 행정 가이드라인과 달라, 기획에 쓴 행정 방안이 사실상 통하지 않음을 확인",
+      "테스트 결과 확인 — 지급 금액의 환수 여부 확인. 세무서 처리 방식이 국세청 행정 가이드라인과 달라, 기획에 쓴 행정 방안의 유효성이 사실상 없음을 확인",
     ],
     fullResult:
-      "선지급한 환급금의 환수율은 60%였습니다. 환수하지 못한 건 중 10%는 고객 어뷰징(의도적 오신고, 고액 체납자의 의도적 신고), 90%는 세무서 오처리였습니다. 서비스가 아니라 행정의 문제라 단기간에 풀 수 없었고, 같은 기획으로는 수익성에 도움이 되지 않는다는 결론을 냈습니다. 이번에 처음 확인한 어뷰징 케이스와 세무서 처리 문제에는 운영 대응안을 만들었고, 오픈 초기 대시보드로 이슈를 빨리 잡으면서 모니터링의 중요성을 확인했습니다.",
+      "선지급한 환급금의 환수율은 60%였습니다. 환수하지 못한 건 중 10%는 고객 어뷰징(의도적 오신고, 고액 체납자의 의도적 신고), 90%는 세무서 오처리였습니다. 서비스가 아니라 행정의 문제라 단기간에 해결할 수 없었고, 같은 기획으로는 수익성에 도움이 되지 않는다는 결론을 냈습니다. 이번에 처음 확인한 어뷰징 케이스와 세무서 처리 문제에는 운영 대응안을 만들었고, 오픈 초기에 대시보드로 이슈를 빠르게 확인하면서 모니터링의 중요성을 확인했습니다.",
     notionUrl: "https://app.notion.com/p/2138937a33b180b5b062fcb1a9e64a59",
     en: {
       title: "Instant Refund Test Service",
@@ -544,13 +544,13 @@ export const projectsData: Project[] = [
     problem:
       "백오피스에서 지원하지 않는 작업은 BE 개발자가 따로 확인하고 처리해야 했습니다. 단순 확인이나 응대도 전보다 리드 타임이 300% 이상 늘어 업무 효율이 떨어지고 고객 불만이 늘었습니다.",
     process: [
-      "개선 필요 사항 리스트업 — 기능 추가로 필요해진 기능, 운영에 필요한 기능, 고쳐야 할 로직 확인. 우선순위 HIGH 이상만 기획 대상으로 선정",
+      "개선 필요 사항 리스트업 — 기능 추가로 필요해진 기능, 운영에 필요한 기능, 개선이 필요한 로직 확인. 우선순위 HIGH 이상만 기획 대상으로 선정",
       "개선안 기획 — 아이템별 초기 기획, 필요 스펙과 버튼 동작 정의",
       "개발 논의 — PM과 일정·담당 논의. 필수 티켓과 후순위 티켓을 다시 나눈 뒤 개발 리딩",
       "개발 확인, QA — 진행 상황 확인. STG 배포 건이 제대로 동작하는지 확인 후 전달",
     ],
     fullResult:
-      "필수 아이템의 개선과 배포를 마쳤고, 빠진 아이템은 하반기 개선 대상으로 넘겼습니다. 업무 효율은 50% 올랐고, BE 개발자가 단순 확인·보정에 쓰던 시간이 줄었습니다.",
+      "필수 아이템의 개선과 배포를 마쳤고, 제외한 아이템은 하반기 개선 대상으로 넘겼습니다. 업무 효율은 50% 올랐고, 단순 확인·보정에 들던 BE 리소스를 확보했습니다.",
     notionUrl: "https://app.notion.com/p/2278937a33b1802e9009c523b9560ab4",
     en: {
       title: "Back-Office Improvements (Logic and Features)",
@@ -582,7 +582,7 @@ export const projectsData: Project[] = [
     result: "운영 프로세스 확립으로 안정적 런칭 기여, 전체 매출의 20.13% 기여",
     tags: ["신규 서비스 운영"],
     background: "더 많은 환급을 제공해 고객을 늘리기 위해 신규 환급 서비스를 열었습니다.",
-    problem: "신규 서비스라 기존 환급 절차와 다른 운영 방식이 필요했지만, 관련 정책이 하나도 없었습니다.",
+    problem: "신규 서비스라 기존 환급 절차와 다른 운영 방식이 필요했지만, 관련 정책이 없었습니다.",
     process: [
       "서비스 파악, 운영 정책 설정 — 대상자 판단, 결제·환불, 엣지 케이스 대응, 고객센터 응대, 어드민 처리 절차",
       "모니터링 대시보드·쿼리 — 정상 플로우 데이터와 비정상 로그 추적 쿼리 작성. 고객 여정 대시보드로 특이 데이터를 보고 이슈 리포팅. 노운 이슈 팔로업 쿼리와 알럿, 클렌징 대상 데이터 확인 쿼리 작성",
@@ -611,7 +611,7 @@ export const projectsData: Project[] = [
     title: "고객 만족도 조사 개선 및 대시보드 제작",
     company: "jarvis",
     period: "2023.06",
-    summary: "삼쩜삼 이용 고객 만족도 조사의 문항과 로직을 고치고, 조사 결과로 고객 Pain Point를 해결할 개선 사항을 찾았습니다.",
+    summary: "삼쩜삼 이용 고객 만족도 조사의 문항과 로직을 개선하고, 조사 결과로 고객 Pain Point를 해결할 개선 사항을 도출했습니다.",
     role: "기획 및 운영",
     result: "설문 간소화로 응답률 개선, 고객 Pain Point 해결 처리율 작년 대비 50% 상승",
     tags: ["운영 모니터링"],
@@ -648,14 +648,14 @@ export const projectsData: Project[] = [
     result: "누적 백로그 5건 해소, 기존 고객 재계약 기반 마련",
     tags: ["서비스 개선"],
     background: "고객사가 계속 요청한 개선 항목이 처리되지 못한 채 쌓여 있었습니다.",
-    problem: "기존 고객의 요청이 반영되지 않아 불만이 계속 쌓였고, 해결이 늦어질수록 재계약 때 리스크가 됐습니다.",
+    problem: "기존 고객의 요청이 반영되지 않아 불만이 계속 쌓였고, 미해결 상태가 길어지면서 재계약 시점의 리스크로 이어졌습니다.",
     process: [
       "요구사항 분류, 우선순위 — VOC와 고객사 요청을 성격별로 나누고 영향 범위와 처리 난이도로 순서 결정",
       "기능 개선 기획 — 항목별 요구사항 정의, 개발 조직과 구현 범위 협의",
       "QA, 반영 — 개발 완료 건 검증 후 서비스 반영, 고객사 안내",
     ],
     fullResult:
-      "오래 남아 있던 요구사항을 정리해 주요 고객의 백로그 5건을 해결했습니다. 기능 개선 요청을 검토-기획-개발 순으로 처리하는 프로세스를 만들었고, 기존 고객 재계약의 바탕이 됐습니다.",
+      "오래 남아 있던 요구사항을 정리해 주요 고객의 백로그 5건을 해결했습니다. 기능 개선 요청을 검토-기획-개발 순으로 처리하는 프로세스를 구축했고, 기존 고객 재계약 기반을 마련했습니다.",
     notionUrl: "https://app.notion.com/p/3b18937a33b1811f842bc7566475919f",
     en: {
       title: "Feature Improvements from Customer Requests and Backlog Clearance",
@@ -679,7 +679,7 @@ export const projectsData: Project[] = [
     title: "VOC 기반 개선 운영 및 시나리오봇 응대율 개선",
     company: "midas",
     period: "2022.01 – 2022.03",
-    summary: "VOC를 데이터로 추출·분류해 개선 항목으로 연결하고, 시나리오봇 응대 구조도 함께 고쳤습니다.",
+    summary: "VOC를 데이터로 추출·분류해 개선 항목으로 연결하고, 시나리오봇 응대 구조도 함께 개선했습니다.",
     role: "VOC 추출 및 분류, 개선 항목 정의, 업그레이드 플래닝 반영 관리, 시나리오봇 개선",
     result: "상반기 VOC 반영률 62% 달성, 시나리오봇 처리율 13% 개선",
     tags: ["운영 개선"],
@@ -687,11 +687,11 @@ export const projectsData: Project[] = [
     problem: "VOC가 응대 단계에서 끝나고 개선 항목으로 이어지지 않았습니다. 시나리오봇이 처리하지 못해 상담으로 넘어가는 문의도 많았습니다.",
     process: [
       "VOC 데이터 추출·분류 — 문의 데이터를 분석해 반복 유형 정리",
-      "개선 항목 정의, 반영 관리 — 유형별 제품 개선 항목을 뽑아 업그레이드 플래닝에 전달하고 반영 여부 추적",
+      "개선 항목 정의, 반영 관리 — 유형별 제품 개선 항목을 도출해 업그레이드 플래닝에 전달하고 반영 여부 추적",
       "시나리오봇 구조 개선 — 봇이 놓치던 문의 유형을 찾아 응답 시나리오 보완",
     ],
     fullResult:
-      "문의 데이터가 제품 개선으로 이어지는 흐름이 생겼고, 시나리오봇 답변 해결률이 올라 운영 시간 밖에도 고객이 필요한 정보를 찾을 수 있게 됐습니다. 상반기 VOC 반영률 62%, 시나리오봇 처리율 13% 개선을 달성했습니다.",
+      "문의 데이터가 제품 개선으로 이어지는 흐름을 만들었고, 시나리오봇 답변 해결률을 높여 운영 시간이 아니어도 고객이 원하는 정보를 찾을 수 있는 환경을 조성했습니다. 상반기 VOC 반영률 62%, 시나리오봇 처리율 13% 개선을 달성했습니다.",
     notionUrl: "https://app.notion.com/p/3b18937a33b181d6a9deec4cc34ffba9",
     en: {
       title: "VOC-Driven Improvements and Scenario Bot Resolution",
@@ -711,6 +711,44 @@ export const projectsData: Project[] = [
     },
   },
   // PERSONAL: Side Projects section, not an employer
+  {
+    id: "proj-personal-4",
+    title: "한국어 slop 표현 교정 스킬 제작 및 배포",
+    company: "personal",
+    period: "2026.12",
+    summary:
+      "AI로 작성한 문서에 반복되는 한국어 slop 표현을 교정하는 Claude Code 스킬을 만들어 깃헙에 배포했습니다. 개인 프로젝트와 업무에서 모두 사용하고 있습니다.",
+    role: "개인 프로젝트",
+    result: "깃헙 배포, 문장 구조와 단어를 고치는 시간 대폭 감소",
+    tags: ["Claude Code 스킬 개발"],
+    background:
+      "AI로 문서나 초기 기획안을 작성하고 확인할 때 slop 표현이 나왔고, Claude가 반복하는 slop 표현이 명확했습니다. 기존 Unslop 스킬은 영어 기준이었습니다. 한글은 코드가 아닌 화면을 직접 읽어 처리해 정확도가 낮았고, 문제를 해결하지 못했습니다.",
+    process: [
+      "조사 및 학습 — 단어 변환, 형용사 위치, 인과 관계 등 반복적으로 나오는 slop 표현 조사. 다양한 상황으로 문서 작성 드라이런을 진행해 자주 나오는 표현 학습",
+      "기획 — 주요 표현의 처리 방안 설정. 가이드 제공, 자체 판단, 피드백으로 이어지는 루프 구조화",
+      "드라이런 및 테스트 — Skill generator로 초안을 만들고 기존 문서로 드라이런 반복. Claude가 생성한 문서의 수정 내용을 파악해 가이드 고도화. 판정이 모호한 부분은 상황별로 나눠 단어 대치와 문장 표현 룰셋 설정. 직접 수정한 문서와 스킬 결과물을 비교해 정확도 테스트",
+    ],
+    fullResult:
+      "깃헙 배포로 업데이트 구조를 구축했습니다(github.com/wuugi/kr-unslop). 문서 작성, 앱 제작 등 한글로 작성하는 문서 전반에 활용하며, 문장 구조와 단어를 고치는 시간이 대폭 줄었습니다. 업무에서도 사용해 업무 효율성을 높이는 데 기여했습니다. 원하는 방향으로 수정하지 못하는 부분은 스킬을 업데이트하며 개선하고 있습니다.",
+    notionUrl: "https://app.notion.com/p/43a8937a33b1803a9094f82ea97659c0",
+    en: {
+      title: "Korean Slop-Editing Skill: Build and Release",
+      summary:
+        "Built a Claude Code skill that corrects the Korean slop phrasing that keeps appearing in AI-written documents, and released it on GitHub. I use it in personal projects and at work.",
+      role: "Personal project",
+      result: "Released on GitHub; far less time spent fixing sentence structure and wording",
+      tags: ["Claude Code Skill Development"],
+      background:
+        "Slop phrasing showed up when writing documents with AI and reviewing early plans, and Claude clearly repeated the same phrases. The existing Unslop skill was based on English. It handled Korean by reading the screen directly rather than through code, so accuracy was low and the problem remained.",
+      process: [
+        "Research — Looked into recurring slop: word substitutions, adjective placement and how cause and effect is phrased. Dry-ran document writing for various situations to learn which phrases come up most",
+        "Planning — Decided how to handle the main phrases. Structured a loop of guidance, the skill's own judgement and feedback",
+        "Dry runs and testing — Drafted the skill with a skill generator and ran it repeatedly on existing documents. Refined the guide from corrections to documents Claude had written. Split ambiguous cases by situation and set rules for word replacement and phrasing. Tested accuracy by comparing hand-edited documents with the skill's output",
+      ],
+      fullResult:
+        "The GitHub release set up a way to ship updates (github.com/wuugi/kr-unslop). I use it across Korean writing, from documents to app building, and spend far less time fixing sentence structure and wording. It also helps me work more efficiently on the job. Where it does not yet edit the way I want, I keep updating it.",
+    },
+  },
   {
     id: "proj-personal-1",
     title: "안드로이드 런처 앱 기획 및 출시",
@@ -765,7 +803,7 @@ export const projectsData: Project[] = [
       "기획 — 종목, 예산, 현재 평단가 등을 입력하고 관리하는 프로젝트 입력 페이지. 보안을 위해 로컬 서버 기반으로 기획. 안전성을 위해 주문 시도 시 금액을 안내하고 승인 / 거부하는 시스템",
       "구현 및 테스트 — Claude Code로 로직 구현. 로컬 실행을 위해 bat 실행 파일로 구현. API 키는 .env로 관리하고 Claude에 제공하지 않음. 승인 / 거절에 텔레그램 봇 활용. 최초 주문 시 정확도를 확인하고, 오류 시 오주문을 막는 안전장치 구현 및 테스트. 자동 주문과 체결 결과 안내에 ntfy 서버 메시지 테스트",
     ],
-    fullResult: "로직 매수, 매도를 완전히 자동화해 관여 필요성 0%를 달성했습니다. 현재도 계속 쓰고 있습니다.",
+    fullResult: "로직 매수, 매도를 완전히 자동화해 관여 필요성 0%를 달성했습니다. 현재도 계속 활용하고 있습니다.",
     notionUrl: "https://app.notion.com/p/4298937a33b1802e816ce1279e139fb1",
     en: {
       title: "Automated Stock Trading Logic and Program",
@@ -798,7 +836,7 @@ export const projectsData: Project[] = [
       "월간 보고에 필요한 데이터를 수집하고 가공하는 데 리소스가 많이 들었습니다. 스프레드시트로 만든 대시보드는 가시성이 떨어졌습니다.",
     process: [
       "조사 — 데이터 수집, 입력, 가공, 분석으로 이어지는 업무 흐름 파악. 대시보드에 필요한 데이터 범위, 주요 기능, 차트 확인",
-      "기획 — Claude Code로 데이터 가공 구조 기획. 실제 업무 데이터는 쓰지 않고 가상 데이터로 데이터 구조 변환 기획. 탭 전환, 노출 차트 등 대시보드 레이아웃 기획",
+      "기획 — Claude Code로 데이터 가공 구조 기획. 실제 업무 데이터는 사용하지 않고 가상 데이터로 데이터 구조 변환 기획. 탭 전환, 노출 차트 등 대시보드 레이아웃 기획",
       "구현 및 테스트 — Claude Code 스킬로 대시보드 구현. 대시보드 스킬을 만들고 slop 표현 삭제. 가상 데이터로 대시보드를 구현한 뒤 테스트",
     ],
     fullResult:
