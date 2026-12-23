@@ -15,7 +15,6 @@ const config: Config = {
         // Hero ink/paper flip with the theme (see --hero-ink / --hero-paper in globals.css).
         ink: "rgb(var(--hero-ink) / <alpha-value>)",
         paper: "rgb(var(--hero-paper) / <alpha-value>)",
-        fade: "rgb(var(--hero-fade) / <alpha-value>)",
         navy: {
           950: "#0a0f1e",
           900: "#0f172a",

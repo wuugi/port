@@ -113,20 +113,16 @@ body {
 
 /* Hero: cream ink on near-black in dark; inverted onto the reference cream in light.
    Space-separated channels so Tailwind's ink/paper colours take an alpha modifier. */
-/* --hero-fade is the side scrim behind the copy, tinted to each GIF's sky (night navy / day haze). */
-:root { --hero-ink: 225 224 204; --hero-paper: 10 10 9; --hero-fade: 14 22 38; }
-.light { --hero-ink: 8 8 7; --hero-paper: 225 224 204; --hero-fade: 238 243 246; }
+:root { --hero-ink: 225 224 204; --hero-paper: 10 10 9; }
+.light { --hero-ink: 8 8 7; --hero-paper: 225 224 204; }
 .hero-ground { background: rgb(var(--hero-paper)); }
-/* Per-theme loop (both files carry an infinite loop count). Only the active theme's file
-   is fetched. The sources are ~560px pixel art, so scale them crisp rather than blurred. */
-.hero-media { background: url("/hero/dark.gif") center / cover no-repeat; image-rendering: pixelated; }
-.light .hero-media { background-image: url("/hero/light.gif"); }
-/* Side scrim behind the copy. Night needs more cover than day: cream text on a mid-blue sky
-   and lit clouds lost too much contrast at the day strength. */
-.hero-scrim { background: linear-gradient(to left, rgb(var(--hero-fade) / .93) 0%, rgb(var(--hero-fade) / .8) 38%, transparent 68%); }
-.light .hero-scrim { background: linear-gradient(to left, rgb(var(--hero-fade) / .85) 0%, rgb(var(--hero-fade) / .55) 30%, transparent 60%); }
-.noise-overlay {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+/* Hero line drawing (components/hairline): one ink in four weights over the card colour. */
+.hero-figure {
+  --hairline-plate: rgb(var(--hero-paper));
+  --hairline-hi: rgb(var(--hero-ink));
+  --hairline-edge: rgb(var(--hero-ink) / 0.55);
+  --hairline-mid: rgb(var(--hero-ink) / 0.36);
+  --hairline-lo: rgb(var(--hero-ink) / 0.2);
 }
 
 /* Theme switch: one page-wide crossfade (see toggleTheme). */
