@@ -9,7 +9,7 @@
 
 ## 구조
 - 모든 텍스트(경력·프로젝트·스킬·About)는 `lib/static-data.ts`에 KO/EN 함께. 런타임 외부 API 없음
-- 페이지는 `/` 하나 (AI FDE / GTM Engineer, 2026-12-10). `/axm`은 `/`로 리다이렉트(`next.config.mjs`). 프로젝트 순서와 노션 분류에 없는 추가 태그(예: AI 에이전트)는 `lib/variants.ts`. 직무별 git 브랜치 분리는 하지 않기로 함
+- 페이지는 `/` 하나 (2026-12-10. 직함은 GTM Engineer, 2026-12-26). `/axm`은 `/`로 리다이렉트(`next.config.mjs`). 프로젝트 순서와 노션 분류에 없는 추가 태그(예: AI 에이전트)는 `lib/variants.ts`. 직무별 git 브랜치 분리는 하지 않기로 함
 - 노션 이미지: `npm run sync:notion` → `public/projects/` + `lib/projects.generated.json`
 - 노션 원문 확인: `npm run sync:notion -- --text`, 사이트와 비교: `npm run notion:diff` (`.env.local`의 `NOTION_TOKEN` 필요)
 - 팔레트는 `app/globals.css` 한 곳. 바꾸면 `npm run check:contrast`

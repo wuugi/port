@@ -14,7 +14,7 @@
 
 - 배포: `main` = `claude/notion-mcp-portfolio-content-qu562q` = 라이브 (2026-10-25, `96a96c4`)
 - 프로젝트 13건: 플렉스 4 · 자비스앤빌런즈 7 · 마이다스인 2. 회사별 시작일 역순
-- `/` 하나만 운영: AI FDE / GTM Engineer (2026-12-10). `/axm`은 `/`로 리다이렉트. 사이드 프로젝트는 별도 섹션 (2026-12-10 이후 상태는 `git log`)
+- `/` 하나만 운영: GTM Engineer (단일 페이지 2026-12-10, 직함 2026-12-26). `/axm`은 `/`로 리다이렉트. 사이드 프로젝트는 별도 섹션 (2026-12-10 이후 상태는 `git log`)
 - 모든 텍스트는 `lib/static-data.ts`에 KO/EN. 런타임 외부 API 없음, 빌드 결과 전부 정적
 - 노션 이미지 12장은 `public/projects/`에 커밋됨 (`npm run sync:notion`)
 - 미결 사항: 없음

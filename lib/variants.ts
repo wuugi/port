@@ -7,7 +7,7 @@ import { projects } from "./projects";
  * field stay shared with the default page; a variant only swaps the title and
  * intro and reorders the projects.
  *
- * Since 2026-12-10 there is one page (AI FDE / GTM Engineer). /axm redirects
+ * Since 2026-12-10 there is one page (GTM Engineer). /axm redirects
  * to / (next.config.mjs) and its project order and tags became the default.
  * Add a variant here again only if a role needs its own title and intro.
  */
@@ -24,7 +24,7 @@ interface VariantConfig {
 
 const configs: Record<Variant, VariantConfig> = {
   default: {
-    projectOrder: ["proj-flex-5", "proj-flex-4", "proj-flex-3", "proj-flex-1", "proj-flex-2"],
+    projectOrder: ["proj-jarvis-4", "proj-flex-5", "proj-personal-3", "proj-flex-1", "proj-flex-4", "proj-flex-3", "proj-flex-2"],
     extraTags: {
       "proj-flex-4": { ko: ["AI 에이전트"], en: ["AI Agent"] },
       "proj-flex-3": { ko: ["자동화"], en: ["Automation"] },

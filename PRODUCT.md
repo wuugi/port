@@ -73,7 +73,7 @@ what the presentation must serve.
   project databases, the About page, the skills database and the template page;
   sharing inherits, so connecting a parent page covers everything beneath it.
 - The `/v2` route and `components/v2/` have been **removed**.
-- **One page (confirmed 2026-12-10):** `/` targets AI FDE / GTM Engineer roles. The
+- **One page (confirmed 2026-12-10):** `/` targets GTM Engineer roles (content leans to Deployment Strategist, 2026-12-26). The
   `/axm` variant was retired and redirects to `/`; its project order and extra tags
   (e.g. AI 에이전트, not in the Notion categories) became the default in `lib/variants.ts`.
   The operations-manager intro was removed. Separate git branches per role were
@@ -84,11 +84,11 @@ what the presentation must serve.
 ## Brand Commitments
 
 - Name: 김현욱 / Kim Hyun Uk.
-- Title: "AI FDE / GTM Engineer", as authored on the Notion About page (2026-12-10). **No years-of-experience claim in the title:** Notion states 총 5년 5개월, so the
+- Title: "GTM Engineer" (confirmed 2026-12-26; AI FDE dropped). **No years-of-experience claim in the title:** Notion states 총 5년 5개월, so the
   earlier "(6년차)" / "6-Year" overstated it in English.
 - Company names as authored. Korean keeps **자비스앤빌런즈 (삼쩜삼)** — 삼쩜삼 is the
   recognisable service brand and must not be dropped for brevity. English uses
-  Midas-in / Jarvis & Villains / Flex.
+  Midas-in / Jobis & Villains / Flex.
 
 ## Evidence on Hand
 

@@ -3,27 +3,27 @@ import type { CareerItem, Project, SkillItem, PersonInfo, CompanyKey } from "./t
 export const personInfo: PersonInfo = {
   name: "김현욱",
   nameEn: "Kim Hyun Uk",
-  title: "AI FDE / GTM Engineer",
+  title: "GTM Engineer",
   email: "hyunuk1245@naver.com",
   phone: "010-2515-5238",
   // Authored in Notion (About page, revised by the author 2026-12-26). Paragraphs are split on a blank line.
   intro:
-    "고객 문제를 파악, 이를 해결하여 서비스 품질의 향상과 매출 증대라는 성과를 이뤘습니다. 현재는 서비스를 구조화하는 기획력과 사업적인 관점, 그리고 AI 활용 능력을 바탕으로 GTM Engineer로서 영업 기반 구축 및 영업 대상 선정, 영업 전략 구축 등의 업무를 통해 영업 전반의 효율과 계약 전환율을 높이고 있습니다.\n\n" +
-    "flex 내 영업 조직에서 사용하는 Day AI의 룰과 온톨로지·하네스를 설계해, 정해진 영업 기준과 견적 조건이 기본 적용되고 오래된 자료가 사용되지 않도록 했습니다. 이를 통해 RD 이후 계약 전환율(RD to close)이 5%에서 15%로 올랐습니다. 또한 AI 상담 답변 검수 에이전트를 Claude Code로 구축해 사람 검수 대비 오판단 20% 감소, 판정 누락 0건을 확인했습니다.\n\n" +
-    "삼쩜삼에서는 부양가족 오신고 안내 자동화를 기획부터 전체 코드 작성까지 직접 진행해 재정 리스크를 약 10억 원 줄였습니다.\n\n" +
-    "개인 프로젝트로 Android 런처 앱을 개발해 Play Store 비공개 테스트를 진행하고 있습니다. 타사 재직자의 업무 과정을 파악해 AI 대시보드를 만들었고, 데이터 정확도 100%를 유지하면서 업무 시간을 50% 줄였습니다.",
+    "고객과 현업의 문제를 데이터로 정의하고, 해결책을 만들어 실제 업무에 정착시켰습니다. 채용, 세무, HR SaaS로 산업이 바뀌어도 업무를 빠르게 파악해 성과를 냈습니다.\n\n" +
+    "현재는 flex의 GTM Engineer로 영업 조직이 매일 사용하는 CRM인 Day AI의 룰과 온톨로지·하네스를 설계하고 있습니다. 영업 기준과 최신 자료가 기본 적용되도록 설정하고, 구성원을 설득해 실제 업무에 적용했습니다. 적용 후 1개월간 RD 이후 계약 전환율(RD to close)은 5%에서 15%로 올랐습니다. AI 상담 답변 검수 에이전트는 Claude Code로 구축해 사람 검수와 병행하며 비교한 뒤 업무에 적용했고, 사람 검수보다 오판단이 20% 적었습니다.\n\n" +
+    "삼쩜삼에서는 서비스 오인지 이슈의 원인을 확인해 관련 문의를 95% 줄였습니다. 부양가족 오신고 안내 자동화는 기획부터 전체 코드 작성까지 직접 진행해 재정 리스크를 약 10억 원 줄였습니다.\n\n" +
+    "개인 프로젝트로 타사 재직자의 월간 보고 업무를 단계별로 나누고 Claude Code로 대시보드를 만들었습니다. 실제 업무에서 측정한 작업 시간은 전월보다 50% 줄었고, 데이터 정확도는 100%를 유지했습니다.",
   education: "경희대학교 지리학/언론정보학",
   educationPeriod: "2014.03 - 2020.02",
   certifications: ["SQLD (23.12.15)"],
   languages: ["영어 일상 회화 가능", "OPIc IH (2026.09)"],
   profileImage: "/profile.png",
   en: {
-    title: "AI FDE / GTM Engineer",
+    title: "GTM Engineer",
     intro:
-      "I find and solve customer problems, and that work has improved service quality and increased revenue. As a GTM Engineer, I now combine service planning, a business perspective and AI skills to set up the groundwork for sales, select target accounts and shape sales strategy, raising sales efficiency and the contract conversion rate.\n\n" +
-      "I design the rules, ontology and harness for Day AI, the tool flex's sales organization uses, so that agreed sales standards and quote conditions apply by default and outdated materials stay out of use. Conversion from Relationship Development to close rose from 5% to 15%. I also built a review agent for AI support answers with Claude Code. It made 20% fewer misjudgements than human review and missed no verdicts.\n\n" +
-      "At Jobis & Villains (Samjeomsam), I handled automated notices for incorrect dependent claims from planning through writing all of the code, reducing financial risk by about KRW 1B.\n\n" +
-      "As a personal project, I am building an Android launcher app, now in closed testing on the Play Store. I also studied how someone at another company works and built an AI dashboard for them. Work time fell by 50% while data accuracy stayed at 100%.",
+      "I use data to define problems for customers and business teams, build solutions and get them into everyday use. Across recruiting, tax and HR SaaS, I learned each business quickly and delivered results.\n\n" +
+      "As a GTM Engineer at flex, I design the rules, ontology and harness for Day AI, the CRM the sales team uses every day. Sales standards and current materials now apply by default, and I brought the team on board to use them. In the month after rollout, conversion from Relationship Development to close rose from 5% to 15%. I also built a review agent for AI support answers with Claude Code and ran it alongside human review before moving the work over. It made 20% fewer misjudgements than human review.\n\n" +
+      "At Jobis & Villains (Samjeomsam), I found the cause of a service misunderstanding and cut related inquiries by 95%. I also handled automated notices for incorrect dependent claims from planning through writing all of the code, reducing financial risk by about KRW 1B.\n\n" +
+      "As a personal project, I broke down the monthly reporting work of someone at another company and built a dashboard with Claude Code. Working time measured in real use fell by 50% from the previous month, and data accuracy stayed at 100%.",
     education: "Kyung Hee University, Geography / Journalism & Communications",
     certifications: ["SQLD (Dec 15, 2023)"],
     languages: ["Conversational English", "OPIc IH (Sep 2026)"],
@@ -65,6 +65,7 @@ export const careerData: CareerItem[] = [
       "고객 페인 포인트 서비스 개선안 기획",
       "SQL 활용 서비스 모니터링 대시보드 생성",
       "서비스 오픈 및 클렌징 담당",
+      "CX 외주 업체 대상 신규 서비스 흐름·대응 방안 교육",
     ],
     en: {
       tasks: [
@@ -76,6 +77,7 @@ export const careerData: CareerItem[] = [
         "Customer pain point–driven service improvement planning",
         "SQL-based service monitoring dashboard creation",
         "Service launch and data cleansing",
+        "Training the outsourced CX vendor on new service flows and how to respond",
       ],
     },
   },
@@ -137,42 +139,44 @@ export const projectsData: Project[] = [
   // FLEX
   {
     id: "proj-flex-5",
-    title: "GTM Brain 온톨로지 설계",
+    title: "Day AI 영업 룰·온톨로지 설계",
     company: "flex",
     period: "2026.11",
     summary:
-      "회사 방향과 맞지 않는 영업 전략과 outdated 자료 때문에 고객 소통을 일원화할 수 없었습니다. GTM Brain으로 정본 데이터를 정립하고, 정본 외 액션을 금지하는 가이드라인을 설계했습니다.",
-    role: "룰·온톨로지 기획 및 설계",
-    result: "RD to close 전환율 5% → 15%, 고객 신뢰 저하 문제 발생 0건",
+      "구성원마다 영업 자료와 기준이 달라 고객 안내가 일치하지 않았습니다. 기준이 되는 자료와 데이터베이스의 연결 구조를 온톨로지로 정리하고, 이전 자료 대신 최신 자료와 정해진 영업 기준이 기본 적용되도록 룰을 설계했습니다.",
+    role: "룰 기획·설계 단독 담당, 세일즈·DA 팀 협의",
+    result: "적용 후 1개월간 RD to close 전환율 5% → 15%, 영업 기준과 견적 조건 기본 적용",
     tags: ["프로젝트 개선"],
     background: "영업에 활용하는 소개서, 산업별 전략, 컨택 메시지가 구성원마다 모두 달랐습니다.",
     problem:
-      "리드 - RD 이후 고객에게 전달하는 메시지가 달라졌고, 전환율 저하와 매출 감소로 이어졌습니다. 특정 구성원의 퍼포먼스가 팀 전체에 학습되지 못했습니다. 팀 전체 성과가 개선되지 못해 매출 목표 달성에 실패했습니다.",
+      "구성원마다 안내 내용과 견적 기준이 달라 고객에게 같은 기준으로 설명하기 어려웠습니다. 특정 구성원의 성과가 팀 전체에 학습되지 못했습니다.",
     process: [
-      "업무 현황 파악 — 컨설턴트 업무 현황을 파악해 문제점 구체화. 자료 업데이트 미파악, 산업 조사 시 다른 자료 활용, 기존 전략에 대한 매몰 문제 확인. 신규 메시지에 대한 파악 부족, 파악하려는 노력 부족 확인",
+      "업무 현황 파악 — 컨설턴트 업무 현황을 파악해 문제점 구체화. 자료 업데이트 미파악, 산업 조사 시 다른 자료 활용, 기존 전략에 대한 매몰 문제 확인. 신규 메시지가 팀에 충분히 공유되지 않음을 확인",
       "필요 사항 구체화, 온톨로지 구조화 — 가이드를 통한 필수 메시지 추가, outdated 데이터 입력 제한, 회사 전략 메시지 자동 입력과 산업별 주요 메시지 관리, objection 관리 메시지. 데이터베이스별 연결·참조 구조와 필수 데이터베이스의 연결성, 확장성 파악",
       "테스트 및 적용 — Day ai, Claude Code, Notion·Slack MCP 등으로 기존 자료 취합 방안 구축. 데이터 적재와 자동 업데이트 프로세스 드라이런 테스트: 업데이트 자료, 슬랙 메시지, 노션 데이터베이스 업데이트, Day ai 딜 전환 성공 시 메시지 학습 확인. 자동 업데이트 및 판정 기준 설정. 정본 데이터 활용 룰 테스트 및 적용: outdate 자료 입력 불가, 산업별 전략 제안과 고객 니즈별 공통 메시지 전달",
+      "팀 설득과 정착 — 자유도가 줄어든다는 의견에 실제 문제 사례와 건수를 공유하고, 룰이 필요한 이유를 설명해 합의. 영업 조직이 매일 사용하는 CRM인 Day AI에 적용",
     ],
     fullResult:
-      "온톨로지 설계로 영업 전략과 자산을 통일했습니다. objection 대응과 제품 기능 질문에 동일한 기준 구조를 설정했습니다. 자동 학습 구조로 자료를 최신 상태로 유지합니다. 제품별 가격 정보, 견적서 양식 등의 파편화 문제를 해결해 영업 활동 효율성을 높였습니다. outdated 데이터를 사용하지 않고 주요 회사 전략에 맞춰 영업을 준비해, RD to close 전환율이 5%에서 15%로 올랐습니다. 오안내, 미허용 프로모션 안내 등으로 고객 신뢰가 떨어지는 문제는 0건으로 줄었습니다.",
+      "온톨로지 설계로 영업 전략과 자산을 통일했습니다. objection 대응과 제품 기능 질문에 동일한 기준 구조를 설정했습니다. 자동 학습 구조로 자료를 최신 상태로 유지합니다. 제품별 가격 정보, 견적서 양식 등의 파편화 문제를 해결해 영업 활동 효율성을 높였습니다. outdated 데이터를 사용하지 않고 주요 회사 전략에 맞춰 영업을 준비해, 적용 후 1개월간 RD to close 전환율이 5%에서 15%로 올랐습니다. 오안내로 고객 신뢰가 떨어지는 문제는 0건으로 줄었습니다.",
     notionUrl: "https://app.notion.com/p/4268937a33b180c78519c7c2afd57307",
     en: {
-      title: "GTM Brain Ontology",
+      title: "Day AI Sales Rules and Ontology",
       summary:
-        "Sales strategies off the company's direction and outdated materials kept customer messages from being unified. I set canonical data in GTM Brain, with guidelines that block actions outside it.",
-      role: "Rule and ontology planning and design",
-      result: "RD-to-close conversion up from 5% to 15%; customer trust issues down to 0",
+        "Sales materials and standards differed by member, so customers heard inconsistent answers. I organized the reference materials and database links into an ontology and designed rules so that current materials and agreed standards apply by default.",
+      role: "Sole owner of rule planning and design, working with the sales and DA teams",
+      result: "RD-to-close conversion up from 5% to 15% in the month after rollout; sales standards and quote conditions applied by default",
       tags: ["Project Improvement"],
       background: "Intro decks, industry strategies and contact messages used in sales differed from person to person.",
       problem:
-        "After the lead and Relationship Development (RD) stages, customers heard different messages. This lowered conversion and led to lower revenue. One member's performance was not learned by the rest of the team. Team results did not improve and the revenue target was missed.",
+        "Each member used different messages and quote standards, so customers did not get consistent answers. What worked for one member was not learned by the rest of the team.",
       process: [
-        "Understanding current work — Looked at how consultants worked to pin down the problems. Found missed material updates, different sources used for industry research, and people sticking with existing strategies. Found new messages were poorly understood, with little effort to learn them",
+        "Understanding current work — Looked at how consultants worked to pin down the problems. Found missed material updates, different sources used for industry research, and people sticking with existing strategies. Found new messages were not shared well enough across the team",
         "Requirements and ontology structure — Required messages added through guides, outdated data blocked from input, company strategy messages filled in automatically, key messages managed by industry, objection-handling messages. Mapped how the databases link and reference each other, and which are required, connected and extensible",
         "Testing and rollout — Built a way to gather existing materials with Day ai, Claude Code and Notion and Slack MCP. Dry-ran data loading and the automatic update process. Checked updated materials, Slack messages and Notion database updates, and whether messages from deals won in Day ai were learned. Set rules for automatic updates and judgement. Tested and applied the rules around canonical data. Outdated material cannot be entered. It suggests strategy by industry and sends common messages by customer need",
+        "Getting the team on board — Some felt the rules reduced their freedom. Shared actual cases and how often they happened, explained why the rules were needed, and reached agreement. Applied them in Day AI, the CRM the sales team uses every day",
       ],
       fullResult:
-        "The ontology unified sales strategy and sales materials. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning. Product pricing and quote templates are no longer scattered, which made sales work more efficient. With no outdated data in use and sales prepared around the company's main strategy, RD-to-close conversion rose from 5% to 15%. Cases where wrong information or unapproved promotions hurt customer trust fell to 0.",
+        "The ontology unified sales strategy and sales materials. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning. Product pricing and quote templates are no longer scattered, which made sales work more efficient. With no outdated data in use and sales prepared around the company's main strategy, RD-to-close conversion rose from 5% to 15% in the month after rollout. Cases where wrong information hurt customer trust fell to 0.",
     },
   },
   {
@@ -241,6 +245,7 @@ export const projectsData: Project[] = [
       "고객 안내 프로세스 결정 — 안내 일정, 방법, 메시지 설정. 이용 약관 변경 안내 메일 작성·발송. 메일 문의 회신 프로세스, 안내 내부 정책, 기본 안내 워크플로우 설정",
       "데이터 연동·대시보드 협업 요청 — 요금제 전환 정보 확인과 안내 자동화를 위해 DA팀에 데이터 연동 요청. 전체 시뮬레이션 데이터 검증용 대시보드 제작을 요청하고 검증",
       "연간 계약 프로세스 설정 — AM이 담당하지 않는 SMB 고객 대상 연간 계약 프로세스 구축. 계약서·견적서 생성 자동화. 이탈 위험 고객 협상 리드",
+      "고객사 협상 — 고객사 10곳 이상의 팀장급·대표와 직접 협상. 서비스에는 만족하지만 예산이 정해져 정가 계약이 어려운 고객사에는 6개월 할인 후 1년 정상가의 18개월 계약을 제안해 체결",
       "이상 데이터 확인 — Pipedrive에는 등록됐지만 계약 관리 어드민에는 누락된 계약을 로직으로 찾아 일괄 반영. 전환 후 금액이 잘못 들어간 고객을 Metabase로 찾아 일괄 처리",
     ],
     fullResult:
@@ -263,6 +268,7 @@ export const projectsData: Project[] = [
         "Customer notification — Set the schedule, channel and message. Wrote and sent the terms-change email. Set up replies to email inquiries, internal notification policy and the basic workflow",
         "Data and dashboard requests — Asked the DA team for a data link to check migration status and automate notices. Also asked for a dashboard of the full simulation data, then reviewed it",
         "Annual contracts — Built an annual-contract process for SMB customers without an AM. Automated contracts and quotes. Led negotiations with customers at risk of leaving",
+        "Customer negotiations — Negotiated directly with team leads and CEOs at 10 or more customers. For one that was happy with the service but could not pay full price within a fixed budget, proposed an 18-month contract (6 months discounted, then 12 at list price), which they signed",
         "Checking anomalies — Found contracts registered in Pipedrive but missing from the contract admin by rule and added them in bulk. Found accounts charged the wrong amount after migration in Metabase and fixed them in bulk",
       ],
       fullResult:
@@ -275,7 +281,7 @@ export const projectsData: Project[] = [
     company: "flex",
     period: "2026.04 – 2026.05",
     summary:
-      "사람이 하던 AI 상담 답변 검수를 AI 에이전트가 판단하도록 바꿨습니다. 검수가 더 빠르고 정확해졌고, 모니터링 리소스를 주요 프로젝트에 활용했습니다.",
+      "사람이 하던 AI 상담 답변 검수를 AI 에이전트가 판단하도록 바꿨습니다. 도입 초기에는 사람 검수와 병행해 결과를 비교했고, 이후 개선·양호 건만 사람이 검토하는 업무로 전환했습니다. 사람 검수보다 오판단이 20% 줄었습니다.",
     role: "프로세스 기획 및 AI 에이전트 기획, 구성",
     result: "검수 처리 속도 50% 향상, 사람 검수 대비 오판단 20% 감소, 판정 누락 0건",
     tags: ["프로세스 개선", "고객 경험 개선"],
@@ -296,7 +302,7 @@ export const projectsData: Project[] = [
     en: {
       title: "Monitoring Agent: Design and Build",
       summary:
-        "Replaced the manual review of AI support answers with an AI agent that judges them. Review got faster and more accurate, and the hours spent monitoring went back to main projects.",
+        "An AI agent now judges the AI support answers that people used to review. It first ran alongside human review so the results could be compared, and people now check only the fair and needs-work cases. It makes 20% fewer misjudgements than human review.",
       role: "Process design; AI agent design and configuration",
       result: "Review 50% faster; 20% fewer misjudgements than human review; no missed verdicts",
       tags: ["Process Improvement", "Customer Experience Improvement"],
@@ -442,7 +448,7 @@ export const projectsData: Project[] = [
     period: "2025.04 – 2025.05",
     summary:
       "오래된 노운 이슈인 부양가족 오신고에 선제적으로 대응하기 위해 경고 메시지 DB를 만들어 기존 데이터와 연결하고, 대상 고객 자동 안내와 문의·환불 처리 기준을 정했습니다.",
-    role: "기획 및 운영",
+    role: "기획, 전체 코드 작성, 운영",
     result: "이슈 후처리 대상 25% 감소, 재정 리스크 약 10억 감소",
     tags: ["데이터 분석", "운영 처리"],
     background:
@@ -464,7 +470,7 @@ export const projectsData: Project[] = [
       title: "Resolving a Critical Known Issue (Incorrect Dependant Filings)",
       summary:
         "Incorrect dependant claims were a long-standing known issue. To catch them, built a database of filing warnings linked to existing data, with automatic notices to affected customers and rules for inquiries and refunds.",
-      role: "Planning and operations",
+      role: "Planning, all of the code, and operations",
       result: "Cases needing follow-up down 25%; about 1bn KRW less financial risk",
       tags: ["Data Analysis", "Operations Handling"],
       background: "Some 삼쩜삼 users claimed dependants who did not meet the requirements, so returns were filed incorrectly.",
@@ -751,14 +757,14 @@ export const projectsData: Project[] = [
   },
   {
     id: "proj-personal-1",
-    title: "안드로이드 런처 앱 기획 및 출시",
+    title: "안드로이드 런처 앱 기획 및 개발",
     company: "personal",
     period: "2026.08 – 현재",
     summary:
       "쿼티 스마트폰에 특화된 기능을 바탕으로 런처 앱을 기획하고 개발했습니다. Play Store 정식 출시를 통한 앱 수익화가 목표입니다.",
     role: "개인 프로젝트",
     result: "Q search Launcher 개발, Play Store 비공개 테스트 진행 중",
-    tags: ["앱 기획 및 출시"],
+    tags: ["앱 기획 및 개발"],
     background:
       "다양한 쿼티 스마트폰이 다시 나오고 있습니다. 폼팩터의 한계로 기존 런처는 불편했고, 기본 앱은 쿼티 키보드 하드웨어를 활용하지 못했습니다.",
     process: [
@@ -769,13 +775,13 @@ export const projectsData: Project[] = [
     fullResult: "Q search Launcher 앱을 개발했고, Play Store 비공개 테스트를 진행하고 있습니다.",
     notionUrl: "https://app.notion.com/p/4298937a33b18017a159c07c84751083",
     en: {
-      title: "Android Launcher App: Planning and Release",
+      title: "Android Launcher App: Planning and Development",
       period: "2026.08 – Present",
       summary:
         "Planned and built a launcher app around features suited to QWERTY smartphones. The goal is to monetise it through a full Play Store release.",
       role: "Personal project",
       result: "Built Q search Launcher; closed testing on Play Store in progress",
-      tags: ["App Planning and Release"],
+      tags: ["App Planning and Development"],
       background:
         "Many QWERTY smartphones are coming back. Their form factor makes existing launchers awkward, and stock apps do not use the hardware keyboard.",
       process: [
@@ -794,32 +800,32 @@ export const projectsData: Project[] = [
     summary:
       "로직 기반 주식 매수·매도 주문을 자동화했습니다. 보유 수량, 잔고, 평단에 따라 주문이 달라지고, 체결 여부 수집과 수익률 계산도 자동으로 합니다.",
     role: "개인 프로젝트",
-    result: "로직 매수, 매도 완전 자동화로 관여 필요성 0%",
+    result: "최초 승인 이후 매수·매도 자동 실행",
     tags: ["서비스 기획 및 자동 로직 구현"],
     background:
       "특정 프로젝트로 주식을 매수, 매도하면서 로직에 따른 반복 주문이 매일 발생했습니다. Open API를 제공하는 증권사도 늘었습니다.",
     process: [
       "조사 — Open API 기능 제공 범위 확인: 주문(일반 주문, LOC 주문), 보유 수량, 시초가, 종가",
-      "기획 — 종목, 예산, 현재 평단가 등을 입력하고 관리하는 프로젝트 입력 페이지. 보안을 위해 로컬 서버 기반으로 기획. 안전성을 위해 주문 시도 시 금액을 안내하고 승인 / 거부하는 시스템",
-      "구현 및 테스트 — Claude Code로 로직 구현. 로컬 실행을 위해 bat 실행 파일로 구현. API 키는 .env로 관리하고 Claude에 제공하지 않음. 승인 / 거절에 텔레그램 봇 활용. 최초 주문 시 정확도를 확인하고, 오류 시 오주문을 막는 안전장치 구현 및 테스트. 자동 주문과 체결 결과 안내에 ntfy 서버 메시지 테스트",
+      "기획 — 종목, 예산, 현재 평단가 등을 입력하고 관리하는 프로젝트 입력 페이지. 보안을 위해 로컬 서버 기반으로 기획. 안전성을 위해 최초 주문 시 금액을 안내하고 승인 / 거부하는 시스템",
+      "구현 및 테스트 — Claude Code로 로직 구현. 로컬 실행을 위해 bat 실행 파일로 구현. API 키는 .env로 관리하고 Claude에 제공하지 않음. 최초 승인 / 거절에 텔레그램 봇 활용. 최초 주문 시 정확도를 확인하고, 오류 시 오주문을 막는 안전장치 구현 및 테스트. 자동 주문과 체결 결과 안내에 ntfy 서버 메시지 테스트",
     ],
-    fullResult: "로직 매수, 매도를 완전히 자동화해 관여 필요성 0%를 달성했습니다. 현재도 계속 활용하고 있습니다.",
+    fullResult: "최초 승인 이후 로직에 따른 매수·매도가 자동으로 실행됩니다. 이상이 있으면 알림을 보내고 주문을 막도록 했으며, 지금까지 이상이 발생한 적은 없습니다. 현재도 계속 활용하고 있습니다.",
     notionUrl: "https://app.notion.com/p/4298937a33b1802e816ce1279e139fb1",
     en: {
       title: "Automated Stock Trading Logic and Program",
       summary:
         "Automated rule-based buy and sell orders. Orders change with holdings, balance and average price, and fills and returns are collected and calculated automatically.",
       role: "Personal project",
-      result: "Rule-based buying and selling fully automated; 0% manual involvement",
+      result: "Buy and sell orders run automatically after a one-time approval",
       tags: ["Service Planning and Automation Logic"],
       background:
         "Running a specific trading plan meant repeated rule-based orders every day. More brokers now offer an Open API.",
       process: [
         "Research — Checked what the Open API covers: orders (regular and LOC), holdings, opening and closing prices",
-        "Planning — An input page to enter and manage stock, budget and current average price. Local-server design for security. For safety, each order shows its amount and waits for approval or rejection",
-        "Build and test — Built the logic with Claude Code, packaged as a .bat file to run locally. API keys kept in .env and not given to Claude. Telegram bot for approve / reject. Checked accuracy on the first order, and built and tested a safeguard against wrong orders on error. Tested ntfy server messages for order and fill notices",
+        "Planning — An input page to enter and manage stock, budget and current average price. Local-server design for security. For safety, the first order shows its amount and waits for approval or rejection",
+        "Build and test — Built the logic with Claude Code, packaged as a .bat file to run locally. API keys kept in .env and not given to Claude. Telegram bot for the first approval or rejection. Checked accuracy on the first order, and built and tested a safeguard against wrong orders on error. Tested ntfy server messages for order and fill notices",
       ],
-      fullResult: "Rule-based buying and selling is fully automated, with 0% manual involvement. Still in use.",
+      fullResult: "After a one-time approval, rule-based orders run automatically. If something looks wrong, the program sends an alert and blocks the order. This has not happened so far. Still in use.",
     },
   },
   {
@@ -833,14 +839,15 @@ export const projectsData: Project[] = [
     result: "업무 시간 50% 단축, 데이터 정확도 100% 유지",
     tags: ["대시보드 구축 및 전환"],
     background:
-      "월간 보고에 필요한 데이터를 수집하고 가공하는 데 리소스가 많이 들었습니다. 스프레드시트로 만든 대시보드는 가시성이 떨어졌습니다.",
+      "월간 보고에 필요한 데이터를 수집하고 가공하는 데 리소스가 많이 들었습니다. 스프레드시트로 만든 대시보드는 가시성이 떨어졌습니다. 특히 어느 담당자의 채널에서 forecast gap이 큰지 바로 보이지 않아, 미팅 사이에 손으로 계산해 전달했습니다. 수기로 입력한 데이터를 다시 가공하면서 휴먼 에러도 발생했습니다.",
     process: [
       "조사 — 데이터 수집, 입력, 가공, 분석으로 이어지는 업무 흐름 파악. 대시보드에 필요한 데이터 범위, 주요 기능, 차트 확인",
       "기획 — Claude Code로 데이터 가공 구조 기획. 실제 업무 데이터는 사용하지 않고 가상 데이터로 데이터 구조 변환 기획. 탭 전환, 노출 차트 등 대시보드 레이아웃 기획",
       "구현 및 테스트 — Claude Code 스킬로 대시보드 구현. 대시보드 스킬을 만들고 slop 표현 삭제. 가상 데이터로 대시보드를 구현한 뒤 테스트",
+      "실제 업무 적용 — 데이터 입력, 차트 제작, 분석, 보고 자료 작성에 걸린 시간과 정확도를 전월과 비교해 효과 확인. 담당자에게 데이터를 받는 단계는 단축이 제한적이었고, 그 이후 단계에서 시간 단축",
     ],
     fullResult:
-      "업무 시간이 50% 줄었고, 데이터 정확도는 이전 업무와 같은 100%를 유지했습니다. 대시보드 가시성이 좋아져 보고 자료의 정확도와 가시성이 높아졌고, 부족한 부분에 대한 대응 플랜을 세우기 쉬워졌습니다.",
+      "실제 업무에서 측정한 작업 시간이 50% 줄었고, 데이터 정확도는 이전 업무와 같은 100%를 유지했습니다. 대시보드 가시성이 좋아져 보고 자료의 정확도와 가시성이 높아졌고, 부족한 부분에 대한 대응 플랜을 세우기 쉬워졌습니다.",
     notionUrl: "https://app.notion.com/p/4298937a33b180579584e554f91607fb",
     en: {
       title: "AI-Built Dashboard and Workflow Improvement",
@@ -850,14 +857,15 @@ export const projectsData: Project[] = [
       result: "Work time cut by 50%, data accuracy kept at 100%",
       tags: ["Dashboard Build and Migration"],
       background:
-        "Collecting and preparing data for monthly reports took a lot of effort. A spreadsheet dashboard was hard to read.",
+        "Collecting and preparing data for monthly reports took a lot of effort. A spreadsheet dashboard was hard to read. It was hard to see whose channel had a large forecast gap, so the gaps were calculated by hand between meetings. Reprocessing manually entered data also caused errors.",
       process: [
         "Research — Mapped the flow from collecting and entering data to processing and analysis. Confirmed the data range, key functions and charts the dashboard needed",
         "Planning — Planned the data-processing structure with Claude Code. Used mock data, not real work data, to plan the structure conversion. Planned the layout: tabs and which charts to show",
         "Build and test — Built the dashboard with a Claude Code skill. Made a dashboard skill and removed slop phrasing. Built with mock data, then tested",
+        "Use at work — Compared the hours and accuracy of data entry, charting, analysis and report writing with the previous month. Waiting for others to send data could be shortened only a little; the time was saved in the steps after that",
       ],
       fullResult:
-        "Work time fell by 50% and data accuracy stayed at 100%, as before. A clearer dashboard made the reports more accurate and easier to read, and made it easier to plan for gaps.",
+        "Working time measured in real use fell by 50%, and data accuracy stayed at 100%, as before. A clearer dashboard made the reports more accurate and easier to read, and made it easier to plan for gaps.",
     },
   },
 ];
@@ -890,7 +898,7 @@ export const companyLabels: Record<CompanyKey, string> = {
 
 export const companyLabelsEn: Record<CompanyKey, string> = {
   flex: "Flex",
-  jarvis: "Jarvis & Villains",
+  jarvis: "Jobis & Villains",
   midas: "Midas-in",
   personal: "Side Project",
 };
