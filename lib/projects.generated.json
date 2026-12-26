@@ -1,23 +1,13 @@
 {
-  "syncedAt": "2026-12-18T11:06:15.447Z",
+  "syncedAt": "2026-12-26T08:18:16.686Z",
   "projects": [
     {
       "notionPageId": "4268937a33b180c78519c7c2afd57307",
       "images": [
         {
           "src": "/projects/4268937a33b180c78519c7c2afd57307-1.png",
-          "width": 1920,
-          "height": 1080
-        },
-        {
-          "src": "/projects/4268937a33b180c78519c7c2afd57307-2.png",
-          "width": 1920,
-          "height": 1080
-        },
-        {
-          "src": "/projects/4268937a33b180c78519c7c2afd57307-3.png",
-          "width": 1920,
-          "height": 1080
+          "width": 2958,
+          "height": 5258
         }
       ]
     },

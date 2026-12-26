@@ -31,6 +31,8 @@ export interface UiStrings {
   process: string;
   result: string;
   close: string;
+  imageMore: string;
+  imageLess: string;
   totalSkills: (n: number) => string;
   categoryLabels: Record<CategoryKey, string>;
   skillTiers: Record<"core" | "working" | "familiar", string>;
@@ -69,6 +71,8 @@ export const ui: Record<Lang, UiStrings> = {
     process: "진행 과정",
     result: "결과",
     close: "닫기",
+    imageMore: "이미지 전체 보기",
+    imageLess: "이미지 접기",
     totalSkills: (n) => `총 ${n}개 스킬`,
     categoryLabels: { data: "데이터 & 분석", tool: "협업 도구", process: "운영 프로세스" },
     skillTiers: { core: "주력", working: "실무 활용", familiar: "사용 경험" },
@@ -106,6 +110,8 @@ export const ui: Record<Lang, UiStrings> = {
     process: "Process",
     result: "Result",
     close: "Close",
+    imageMore: "Show full image",
+    imageLess: "Collapse image",
     totalSkills: (n) => `${n} skills`,
     categoryLabels: { data: "Data & Analytics", tool: "Collaboration Tools", process: "Operations Process" },
     skillTiers: { core: "Core", working: "Working", familiar: "Familiar" },

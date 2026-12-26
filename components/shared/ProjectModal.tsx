@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Image from "next/image";
-import type { Project } from "@/lib/types";
+import type { Project, ProjectImage } from "@/lib/types";
 import { companyLabels, companyLabelsEn } from "@/lib/static-data";
 import { useLang } from "@/lib/lang-context";
 import { ui } from "@/lib/i18n";
@@ -18,6 +18,45 @@ function Label({ children }: { children: React.ReactNode }) {
     <span className="block text-xs font-medium uppercase tracking-wide text-[var(--text-muted)]">
       {children}
     </span>
+  );
+}
+
+/** A very tall image (a full diagram, a phone capture) opens as its top square. */
+function ProjectImageView({ img, alt }: { img: ProjectImage; alt: string }) {
+  const { lang } = useLang();
+  const t = ui[lang];
+  const [open, setOpen] = useState(false);
+  const tall = img.height > img.width * 1.5;
+
+  return (
+    <figure>
+      <div className={tall && !open ? "aspect-square overflow-hidden" : ""}>
+        <Image
+          src={img.src}
+          alt={alt}
+          width={img.width}
+          height={img.height}
+          sizes="(max-width: 672px) 90vw, 600px"
+          loading="lazy"
+          // The image is its own edge; a border would be another rectangle.
+          className="w-full h-auto"
+          // A file removed from public/ must not leave a torn frame (or its
+          // button) behind in the middle of the case study.
+          onError={(e) => {
+            (e.currentTarget.closest("figure") as HTMLElement).style.display = "none";
+          }}
+        />
+      </div>
+      {tall && (
+        <button
+          onClick={() => setOpen(!open)}
+          aria-expanded={open}
+          className="w-full py-3 border-b border-[var(--border)] text-sm font-medium text-[var(--text-muted)] hover:text-[var(--text)] transition-colors"
+        >
+          {open ? t.imageLess : t.imageMore}
+        </button>
+      )}
+    </figure>
   );
 }
 
@@ -151,22 +190,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
             // shrank the rest past reading size.
             <div className="mt-8 space-y-3">
               {shown.images.map((img, i) => (
-                <Image
-                  key={img.src}
-                  src={img.src}
-                  alt={`${shown.title} ${i + 1}`}
-                  width={img.width}
-                  height={img.height}
-                  sizes="(max-width: 672px) 90vw, 600px"
-                  loading="lazy"
-                  // The image is its own edge; a border would be another rectangle.
-                  className="w-full h-auto"
-                  // A file removed from public/ must not leave a torn frame
-                  // behind in the middle of the case study.
-                  onError={(e) => {
-                    (e.currentTarget as HTMLElement).style.display = "none";
-                  }}
-                />
+                <ProjectImageView key={img.src} img={img} alt={`${shown.title} ${i + 1}`} />
               ))}
             </div>
           )}
