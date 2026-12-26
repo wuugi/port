@@ -6,12 +6,12 @@ export const personInfo: PersonInfo = {
   title: "AI FDE / GTM Engineer",
   email: "hyunuk1245@naver.com",
   phone: "010-2515-5238",
-  // Authored in Notion (About page, rewritten by the author 2026-12-10). Paragraphs are split on a blank line.
+  // Authored in Notion (About page, revised by the author 2026-12-26). Paragraphs are split on a blank line.
   intro:
-    "서비스 운영과 CX 업무를 맡으며 고객 문제를 직접 정의해 온 경험을 바탕으로 AI 활용 GTM Engineer로 영업 기회를 포착해 전달하고, 영업 전략을 수립·관리하고 있습니다.\n\n" +
-    "AI를 안정성을 고려하여 활용할 수 있도록 온톨로지와 하네스를 구축했습니다. 이를 통해 데이터 오사용과 outdate 자료 이용을 막았습니다. 또한 CX팀 업무 간 모니터링 에이전트를 구축하여 사람 검수 대비 오판단 20% 감소, 판정 누락 0건을 확인했습니다.\n\n" +
-    "개인 프로젝트로 AI를 이용한 앱 출시를 진행했습니다. 뿐만 아니라 개인 사이드 프로젝트를 통해 특정 업무의 니즈를 수집, 진행하는 프로세스의 문제를 파악해 AI를 활용하여 이를 해결하는 FDE 업무도 진행했습니다. 이를 통해 데이터 정확도는 100% 유지, 업무 시간을 50% 감소시켰습니다.\n\n" +
-    "문제 파악과 해결 방법 기획, 안정성을 고려하여 실행하는 실행력을 바탕으로 AI를 활용한 다양한 문제를 해결하고 있습니다.",
+    "고객 문제를 파악, 이를 해결하여 서비스 품질의 향상과 매출 증대라는 성과를 이뤘습니다. 현재는 서비스를 구조화하는 기획력과 사업적인 관점, 그리고 AI 활용 능력을 바탕으로 GTM Engineer로서 영업 기반 구축 및 영업 대상 선정, 영업 전략 구축 등의 업무를 통해 영업 전반의 효율과 계약 전환율을 높이고 있습니다.\n\n" +
+    "flex 내 영업 조직에서 사용하는 Day AI의 룰과 온톨로지·하네스를 설계해, 정해진 영업 기준과 견적 조건이 기본 적용되고 오래된 자료가 사용되지 않도록 했습니다. 이를 통해 RD 이후 계약 전환율(RD to close)이 5%에서 15%로 올랐습니다. 또한 AI 상담 답변 검수 에이전트를 Claude Code로 구축해 사람 검수 대비 오판단 20% 감소, 판정 누락 0건을 확인했습니다.\n\n" +
+    "삼쩜삼에서는 부양가족 오신고 안내 자동화를 기획부터 전체 코드 작성까지 직접 진행해 재정 리스크를 약 10억 원 줄였습니다.\n\n" +
+    "개인 프로젝트로 Android 런처 앱을 개발해 Play Store 비공개 테스트를 진행하고 있습니다. 타사 재직자의 업무 과정을 파악해 AI 대시보드를 만들었고, 데이터 정확도 100%를 유지하면서 업무 시간을 50% 줄였습니다.",
   education: "경희대학교 지리학/언론정보학",
   educationPeriod: "2014.03 - 2020.02",
   certifications: ["SQLD (23.12.15)"],
@@ -20,10 +20,10 @@ export const personInfo: PersonInfo = {
   en: {
     title: "AI FDE / GTM Engineer",
     intro:
-      "In service operations and CX work, I defined customer problems firsthand. Building on that, I work as a GTM Engineer using AI. I spot sales opportunities and pass them on, and I set and manage sales strategy.\n\n" +
-      "To make AI use reliable, I built an ontology and a harness. They keep data from being misused and stop outdated materials from being used. I also built a monitoring agent for the CX team's work and confirmed 20% fewer misjudgements than human review, with no missed verdicts.\n\n" +
-      "As a personal project, I released an app built with AI. Through side projects I have also done FDE work. I gathered the needs of a specific job, found the problems in how it ran, and solved them with AI. Data accuracy stayed at 100% and work time fell by 50%.\n\n" +
-      "I solve a range of problems with AI by finding the problem, planning the fix, and carrying it out safely.",
+      "I find and solve customer problems, and that work has improved service quality and increased revenue. As a GTM Engineer, I now combine service planning, a business perspective and AI skills to set up the groundwork for sales, select target accounts and shape sales strategy, raising sales efficiency and the contract conversion rate.\n\n" +
+      "I design the rules, ontology and harness for Day AI, the tool flex's sales organization uses, so that agreed sales standards and quote conditions apply by default and outdated materials stay out of use. Conversion from Relationship Development to close rose from 5% to 15%. I also built a review agent for AI support answers with Claude Code. It made 20% fewer misjudgements than human review and missed no verdicts.\n\n" +
+      "At Jobis & Villains (Samjeomsam), I handled automated notices for incorrect dependent claims from planning through writing all of the code, reducing financial risk by about KRW 1B.\n\n" +
+      "As a personal project, I am building an Android launcher app, now in closed testing on the Play Store. I also studied how someone at another company works and built an AI dashboard for them. Work time fell by 50% while data accuracy stayed at 100%.",
     education: "Kyung Hee University, Geography / Journalism & Communications",
     certifications: ["SQLD (Dec 15, 2023)"],
     languages: ["Conversational English", "OPIc IH (Sep 2026)"],
@@ -83,7 +83,7 @@ export const careerData: CareerItem[] = [
     company: "플렉스",
     companyKey: "flex",
     role: "Customer Experience Manager",
-    period: "2026.1 – 2026.11",
+    period: "2026.1 – 2026.10",
     tasks: [
       "CRM 전체 개편 및 관리",
       "요금제 개편 전환 로직 설계 및 고객 안내 프로세스 기획·운영",
@@ -115,19 +115,19 @@ export const careerData: CareerItem[] = [
     role: "GTM Engineer",
     period: "2026.11",
     tasks: [
-      "AI 활용 영업 Enablement 시스템 구현 및 구축",
+      "Day AI 기반 영업 Enablement 룰 설계",
       "CRM 데이터 싱크 및 관리 체계 구축",
-      "GTM Brain 학습 및 활용 시스템 구축",
-      "AI 시스템 온톨로지 및 하네스 구축",
-      "영업 활동 자체 학습 프로그레스 시스템 구축",
+      "Day AI 내 GTM Brain 학습·활용 구조 설계",
+      "Day AI 온톨로지·하네스 설계",
+      "영업 활동 학습 룰 설계",
     ],
     en: {
       tasks: [
-        "Building an AI-based sales enablement system",
+        "Designing sales enablement rules on Day AI",
         "Setting up CRM data sync and its management",
-        "Building the GTM Brain learning and usage system",
-        "Building the ontology and harness for AI systems",
-        "Building a self-learning progress system for sales activity",
+        "Designing how GTM Brain learns and is used within Day AI",
+        "Designing the Day AI ontology and harness",
+        "Designing rules for learning from sales activity",
       ],
     },
   },
@@ -137,12 +137,12 @@ export const projectsData: Project[] = [
   // FLEX
   {
     id: "proj-flex-5",
-    title: "GTM Brain 온톨로지 구축",
+    title: "GTM Brain 온톨로지 설계",
     company: "flex",
     period: "2026.11",
     summary:
-      "회사 방향과 맞지 않는 영업 전략과 outdated 자료 때문에 고객 소통을 일원화할 수 없었습니다. GTM Brain으로 정본 데이터를 정립하고, 정본 외 액션을 금지하는 가이드라인 시스템을 구축했습니다.",
-    role: "시스템 기획 및 구축",
+      "회사 방향과 맞지 않는 영업 전략과 outdated 자료 때문에 고객 소통을 일원화할 수 없었습니다. GTM Brain으로 정본 데이터를 정립하고, 정본 외 액션을 금지하는 가이드라인을 설계했습니다.",
+    role: "룰·온톨로지 기획 및 설계",
     result: "RD to close 전환율 5% → 15%, 고객 신뢰 저하 문제 발생 0건",
     tags: ["프로젝트 개선"],
     background: "영업에 활용하는 소개서, 산업별 전략, 컨택 메시지가 구성원마다 모두 달랐습니다.",
@@ -151,16 +151,16 @@ export const projectsData: Project[] = [
     process: [
       "업무 현황 파악 — 컨설턴트 업무 현황을 파악해 문제점 구체화. 자료 업데이트 미파악, 산업 조사 시 다른 자료 활용, 기존 전략에 대한 매몰 문제 확인. 신규 메시지에 대한 파악 부족, 파악하려는 노력 부족 확인",
       "필요 사항 구체화, 온톨로지 구조화 — 가이드를 통한 필수 메시지 추가, outdated 데이터 입력 제한, 회사 전략 메시지 자동 입력과 산업별 주요 메시지 관리, objection 관리 메시지. 데이터베이스별 연결·참조 구조와 필수 데이터베이스의 연결성, 확장성 파악",
-      "시스템 테스트 및 구현 — Day ai, Claude Code, Notion·Slack MCP 등으로 기존 자료 취합 방안 구축. 데이터 적재와 자동 업데이트 프로세스 드라이런 테스트: 업데이트 자료, 슬랙 메시지, 노션 데이터베이스 업데이트, Day ai 딜 전환 성공 시 메시지 학습 확인. 자동 업데이트 및 판정 기준 설정. 정본 데이터 활용 시스템 테스트 및 구축: outdate 자료 입력 불가, 산업별 전략 제안과 고객 니즈별 공통 메시지 전달",
+      "테스트 및 적용 — Day ai, Claude Code, Notion·Slack MCP 등으로 기존 자료 취합 방안 구축. 데이터 적재와 자동 업데이트 프로세스 드라이런 테스트: 업데이트 자료, 슬랙 메시지, 노션 데이터베이스 업데이트, Day ai 딜 전환 성공 시 메시지 학습 확인. 자동 업데이트 및 판정 기준 설정. 정본 데이터 활용 룰 테스트 및 적용: outdate 자료 입력 불가, 산업별 전략 제안과 고객 니즈별 공통 메시지 전달",
     ],
     fullResult:
-      "온톨로지 구축으로 영업 전략과 자산을 통일했습니다. objection 대응과 제품 기능 질문에 동일한 기준 구조를 설정했습니다. 자동 학습 구조로 자료를 최신 상태로 유지합니다. 제품별 가격 정보, 견적서 양식 등의 파편화 문제를 해결해 영업 활동 효율성을 높였습니다. outdated 데이터를 사용하지 않고 주요 회사 전략에 맞춰 영업을 준비해, RD to close 전환율이 5%에서 15%로 올랐습니다. 오안내, 미허용 프로모션 안내 등으로 고객 신뢰가 떨어지는 문제는 0건으로 줄었습니다.",
+      "온톨로지 설계로 영업 전략과 자산을 통일했습니다. objection 대응과 제품 기능 질문에 동일한 기준 구조를 설정했습니다. 자동 학습 구조로 자료를 최신 상태로 유지합니다. 제품별 가격 정보, 견적서 양식 등의 파편화 문제를 해결해 영업 활동 효율성을 높였습니다. outdated 데이터를 사용하지 않고 주요 회사 전략에 맞춰 영업을 준비해, RD to close 전환율이 5%에서 15%로 올랐습니다. 오안내, 미허용 프로모션 안내 등으로 고객 신뢰가 떨어지는 문제는 0건으로 줄었습니다.",
     notionUrl: "https://app.notion.com/p/4268937a33b180c78519c7c2afd57307",
     en: {
       title: "GTM Brain Ontology",
       summary:
-        "Sales strategies off the company's direction and outdated materials kept customer messages from being unified. I set canonical data in GTM Brain, with a guideline system that blocks actions outside it.",
-      role: "System planning and build",
+        "Sales strategies off the company's direction and outdated materials kept customer messages from being unified. I set canonical data in GTM Brain, with guidelines that block actions outside it.",
+      role: "Rule and ontology planning and design",
       result: "RD-to-close conversion up from 5% to 15%; customer trust issues down to 0",
       tags: ["Project Improvement"],
       background: "Intro decks, industry strategies and contact messages used in sales differed from person to person.",
@@ -169,7 +169,7 @@ export const projectsData: Project[] = [
       process: [
         "Understanding current work — Looked at how consultants worked to pin down the problems. Found missed material updates, different sources used for industry research, and people sticking with existing strategies. Found new messages were poorly understood, with little effort to learn them",
         "Requirements and ontology structure — Required messages added through guides, outdated data blocked from input, company strategy messages filled in automatically, key messages managed by industry, objection-handling messages. Mapped how the databases link and reference each other, and which are required, connected and extensible",
-        "Testing and build — Built a way to gather existing materials with Day ai, Claude Code and Notion and Slack MCP. Dry-ran data loading and the automatic update process. Checked updated materials, Slack messages and Notion database updates, and whether messages from deals won in Day ai were learned. Set rules for automatic updates and judgement. Tested and built the system around canonical data. Outdated material cannot be entered. It suggests strategy by industry and sends common messages by customer need",
+        "Testing and rollout — Built a way to gather existing materials with Day ai, Claude Code and Notion and Slack MCP. Dry-ran data loading and the automatic update process. Checked updated materials, Slack messages and Notion database updates, and whether messages from deals won in Day ai were learned. Set rules for automatic updates and judgement. Tested and applied the rules around canonical data. Outdated material cannot be entered. It suggests strategy by industry and sends common messages by customer need",
       ],
       fullResult:
         "The ontology unified sales strategy and sales materials. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning. Product pricing and quote templates are no longer scattered, which made sales work more efficient. With no outdated data in use and sales prepared around the company's main strategy, RD-to-close conversion rose from 5% to 15%. Cases where wrong information or unapproved promotions hurt customer trust fell to 0.",
