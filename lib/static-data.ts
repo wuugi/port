@@ -9,7 +9,7 @@ export const personInfo: PersonInfo = {
   // Authored in Notion (About page, revised by the author 2026-12-26). Paragraphs are split on a blank line.
   intro:
     "고객과 현업의 문제를 데이터로 정의하고, 해결책을 만들어 실제 업무에 정착시켰습니다. 채용, 세무, HR SaaS로 산업이 바뀌어도 업무를 빠르게 파악해 성과를 냈습니다.\n\n" +
-    "현재는 flex의 GTM Engineer로 영업 조직이 매일 사용하는 CRM인 Day AI의 룰과 온톨로지·하네스를 설계하고 있습니다. 영업 기준과 최신 자료가 기본 적용되도록 설정하고, 구성원을 설득해 실제 업무에 적용했습니다. 적용 후 1개월간 RD 이후 계약 전환율(RD to close)은 5%에서 15%로 올랐습니다. AI 상담 답변 검수 에이전트는 Claude Code로 구축해 사람 검수와 병행하며 비교한 뒤 업무에 적용했고, 사람 검수보다 오판단이 20% 적었습니다.\n\n" +
+    "현재는 flex의 GTM Engineer로 영업 조직이 매일 사용하는 CRM인 Day AI의 룰과 온톨로지·하네스를 설계하고 있습니다. 영업 기준과 최신 자료가 기본 적용되도록 설정하고, 구성원을 설득해 실제 업무에 적용했습니다. 적용 후 1개월간 RD 이후 계약 전환율(RD to close)은 10% 개선됐습니다. AI 상담 답변 검수 에이전트는 Claude Code로 구축해 사람 검수와 병행하며 비교한 뒤 업무에 적용했고, 사람 검수보다 오판단이 20% 적었습니다.\n\n" +
     "삼쩜삼에서는 서비스 오인지 이슈의 원인을 확인해 관련 문의를 95% 줄였습니다. 부양가족 오신고 안내 자동화는 기획부터 전체 코드 작성까지 직접 진행해 재정 리스크를 약 10억 원 줄였습니다.\n\n" +
     "개인 프로젝트로 타사 재직자의 월간 보고 업무를 단계별로 나누고 Claude Code로 대시보드를 만들었습니다. 실제 업무에서 측정한 작업 시간은 전월보다 50% 줄었고, 데이터 정확도는 100%를 유지했습니다.",
   education: "경희대학교 지리학/언론정보학",
@@ -21,7 +21,7 @@ export const personInfo: PersonInfo = {
     title: "GTM Engineer",
     intro:
       "I use data to define problems for customers and business teams, build solutions and get them into everyday use. Across recruiting, tax and HR SaaS, I learned each business quickly and delivered results.\n\n" +
-      "As a GTM Engineer at flex, I design the rules, ontology and harness for Day AI, the CRM the sales team uses every day. Sales standards and current materials now apply by default, and I brought the team on board to use them. In the month after rollout, conversion from Relationship Development to close rose from 5% to 15%. I also built a review agent for AI support answers with Claude Code and ran it alongside human review before moving the work over. It made 20% fewer misjudgements than human review.\n\n" +
+      "As a GTM Engineer at flex, I design the rules, ontology and harness for Day AI, the CRM the sales team uses every day. Sales standards and current materials now apply by default, and I brought the team on board to use them. In the month after rollout, conversion from Relationship Development to close improved by 10%. I also built a review agent for AI support answers with Claude Code and ran it alongside human review before moving the work over. It made 20% fewer misjudgements than human review.\n\n" +
       "At Jobis & Villains (Samjeomsam), I found the cause of a service misunderstanding and cut related inquiries by 95%. I also handled automated notices for incorrect dependent claims from planning through writing all of the code, reducing financial risk by about KRW 1B.\n\n" +
       "As a personal project, I broke down the monthly reporting work of someone at another company and built a dashboard with Claude Code. Working time measured in real use fell by 50% from the previous month, and data accuracy stayed at 100%.",
     education: "Kyung Hee University, Geography / Journalism & Communications",
@@ -145,7 +145,7 @@ export const projectsData: Project[] = [
     summary:
       "구성원마다 영업 자료와 기준이 달라 고객 안내가 일치하지 않았습니다. 기준이 되는 자료와 데이터베이스의 연결 구조를 온톨로지로 정리하고, 이전 자료 대신 최신 자료와 정해진 영업 기준이 기본 적용되도록 룰을 설계했습니다.",
     role: "룰 기획·설계 단독 담당, 세일즈·DA 팀 협의",
-    result: "적용 후 1개월간 RD to close 전환율 5% → 15%, 영업 기준과 견적 조건 기본 적용",
+    result: "적용 후 1개월간 RD to close 전환율 10% 개선, 영업 기준과 견적 조건 기본 적용",
     tags: ["프로젝트 개선"],
     background: "영업에 활용하는 소개서, 산업별 전략, 컨택 메시지가 구성원마다 모두 달랐습니다.",
     problem:
@@ -157,14 +157,14 @@ export const projectsData: Project[] = [
       "팀 설득과 정착 — 자유도가 줄어든다는 의견에 실제 문제 사례와 건수를 공유하고, 룰이 필요한 이유를 설명해 합의. 영업 조직이 매일 사용하는 CRM인 Day AI에 적용",
     ],
     fullResult:
-      "온톨로지 설계로 영업 전략과 자산을 통일했습니다. objection 대응과 제품 기능 질문에 동일한 기준 구조를 설정했습니다. 자동 학습 구조로 자료를 최신 상태로 유지합니다. 제품별 가격 정보, 견적서 양식 등의 파편화 문제를 해결해 영업 활동 효율성을 높였습니다. outdated 데이터를 사용하지 않고 주요 회사 전략에 맞춰 영업을 준비해, 적용 후 1개월간 RD to close 전환율이 5%에서 15%로 올랐습니다. 오안내로 고객 신뢰가 떨어지는 문제는 0건으로 줄었습니다.",
+      "온톨로지 설계로 영업 전략과 자산을 통일했습니다. objection 대응과 제품 기능 질문에 동일한 기준 구조를 설정했습니다. 자동 학습 구조로 자료를 최신 상태로 유지합니다. 제품별 가격 정보, 견적서 양식 등의 파편화 문제를 해결해 영업 활동 효율성을 높였습니다. outdated 데이터를 사용하지 않고 주요 회사 전략에 맞춰 영업을 준비해, 적용 후 1개월간 RD to close 전환율이 10% 개선됐습니다. 오안내로 고객 신뢰가 떨어지는 문제는 0건으로 줄었습니다.",
     notionUrl: "https://app.notion.com/p/4268937a33b180c78519c7c2afd57307",
     en: {
       title: "Day AI Sales Rules and Ontology",
       summary:
         "Sales materials and standards differed by member, so customers heard inconsistent answers. I organized the reference materials and database links into an ontology and designed rules so that current materials and agreed standards apply by default.",
       role: "Sole owner of rule planning and design, working with the sales and DA teams",
-      result: "RD-to-close conversion up from 5% to 15% in the month after rollout; sales standards and quote conditions applied by default",
+      result: "RD-to-close conversion improved by 10% in the month after rollout; sales standards and quote conditions applied by default",
       tags: ["Project Improvement"],
       background: "Intro decks, industry strategies and contact messages used in sales differed from person to person.",
       problem:
@@ -176,7 +176,7 @@ export const projectsData: Project[] = [
         "Getting the team on board — Some felt the rules reduced their freedom. Shared actual cases and how often they happened, explained why the rules were needed, and reached agreement. Applied them in Day AI, the CRM the sales team uses every day",
       ],
       fullResult:
-        "The ontology unified sales strategy and sales materials. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning. Product pricing and quote templates are no longer scattered, which made sales work more efficient. With no outdated data in use and sales prepared around the company's main strategy, RD-to-close conversion rose from 5% to 15% in the month after rollout. Cases where wrong information hurt customer trust fell to 0.",
+        "The ontology unified sales strategy and sales materials. Objection handling and product feature questions now follow one set of criteria. Materials stay current through automatic learning. Product pricing and quote templates are no longer scattered, which made sales work more efficient. With no outdated data in use and sales prepared around the company's main strategy, RD-to-close conversion improved by 10% in the month after rollout. Cases where wrong information hurt customer trust fell to 0.",
     },
   },
   {
@@ -233,7 +233,7 @@ export const projectsData: Project[] = [
     summary:
       "기능 중심 요금 체계를 요금제 형태로 바꾸는 개편에서 요금제 분류, 요금 적용 로직과 전환 작업, 고객 안내·대응 프로세스를 맡았습니다.",
     role: "전환 PM: 엣지 케이스 대응, 기술 검토, 전체 일정 담당 / 고객 안내 프로세스 기획·운영 (금액 설정은 회계 결정)",
-    result: "NDR 118% 달성, 이탈율 10% 이하 유지, 선납금 약 0.5억 원 확보",
+    result: "NDR 증가, 이탈율 10% 이하 유지, 선납금 약 0.5억 원 확보",
     tags: ["비즈니스 액션"],
     background:
       "비즈니스 목표를 위해 요금 인상이 필요했고, 단순 인상이 아니라 기능 중심에서 요금제 형태로 요금 체계를 바꾸기로 했습니다.",
@@ -249,14 +249,14 @@ export const projectsData: Project[] = [
       "이상 데이터 확인 — Pipedrive에는 등록됐지만 계약 관리 어드민에는 누락된 계약을 로직으로 찾아 일괄 반영. 전환 후 금액이 잘못 들어간 고객을 Metabase로 찾아 일괄 처리",
     ],
     fullResult:
-      "레거시 코드 때문에 전환 중 생긴 문제들을 엣지 케이스별로 직접 검토하고 변경 로직을 확정했습니다. 약관 변경을 미리 안내한 뒤 요금제 전환을 마쳤고, NDR은 118%로 올랐습니다. 이탈 위험 고객을 연간 계약으로 전환해 선납금 약 0.5억 원을 확보했고, 이탈율은 10% 이하로 유지했습니다.",
+      "레거시 코드 때문에 전환 중 생긴 문제들을 엣지 케이스별로 직접 검토하고 변경 로직을 확정했습니다. 약관 변경을 미리 안내한 뒤 요금제 전환을 마쳤고, NDR은 증가했습니다. 이탈 위험 고객을 연간 계약으로 전환해 선납금 약 0.5억 원을 확보했고, 이탈율은 10% 이하로 유지했습니다.",
     notionUrl: "https://app.notion.com/p/36b8937a33b180cc8f31f3cd9919dd82",
     en: {
       title: "Pricing Plan Migration",
       summary:
         "In a move from feature-based billing to plans, owned the plan structure, the pricing logic and migration, and the process for notifying and supporting customers.",
       role: "Migration PM: edge cases, technical review and the overall schedule / customer notification process (prices set by finance)",
-      result: "NDR 118%; churn kept under 10%; about 50m KRW in prepayments",
+      result: "Higher NDR; churn kept under 10%; about 50m KRW in prepayments",
       tags: ["Business Action"],
       background:
         "Prices had to rise to meet business targets, and instead of a simple increase the company moved from feature-based billing to plans.",
@@ -272,7 +272,7 @@ export const projectsData: Project[] = [
         "Checking anomalies — Found contracts registered in Pipedrive but missing from the contract admin by rule and added them in bulk. Found accounts charged the wrong amount after migration in Metabase and fixed them in bulk",
       ],
       fullResult:
-        "Reviewed each edge case that legacy code caused during migration and settled the change logic. Terms changes were announced in advance and the migration was completed; NDR rose to 118%. Moving at-risk customers to annual contracts brought in about 50m KRW in prepayments, and churn stayed under 10%.",
+        "Reviewed each edge case that legacy code caused during migration and settled the change logic. Terms changes were announced in advance and the migration was completed; NDR increased. Moving at-risk customers to annual contracts brought in about 50m KRW in prepayments, and churn stayed under 10%.",
     },
   },
   {

@@ -31,7 +31,7 @@ without having to read everything.
 ## Positioning
 
 Not a résumé restated as a web page. Each project leads with a concrete operational
-outcome (NDR 118% 달성, 관련 문의 95% 감소, 이슈 후처리 대상 25% 감소 …) and is backed by a
+outcome (NDR 증가, 관련 문의 95% 감소, 이슈 후처리 대상 25% 감소 …) and is backed by a
 full case narrative — 배경 / 문제 인식 / 진행 과정 / 결과.
 
 The evidence here is operational metrics and decision-making, not visual artifacts.
